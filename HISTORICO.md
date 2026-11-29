@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-11-29 | Cascavel não bota ovo, e a mãe fica com os filhotes
 - 2026-11-29 | Seu anel de ouro pode ter vindo de estrelas que bateram
 - 2026-11-29 | Quando Os Urubus Somem, Gente Morre (vídeo longo https://youtu.be/bCNDcJs1zbo)
 - 2026-11-28 | O urubu faz cocô nas pernas, e tem um motivo
