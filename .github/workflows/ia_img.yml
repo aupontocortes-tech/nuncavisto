@@ -5,6 +5,7 @@ on:
       prompt: {description: 'prompt em inglês', required: true}
       saida: {description: 'caminho de saída', required: true}
       cartum: {description: 'estilo cartum (1) ou foto (0)', default: '1'}
+      estilo: {description: 'estilo livre (opcional, substitui os outros)', default: ''}
 permissions:
   contents: write
 jobs:
@@ -21,6 +22,7 @@ jobs:
           PROMPT: ${{ inputs.prompt }}
           SAIDA: ${{ inputs.saida }}
           CARTUM: ${{ inputs.cartum }}
+          ESTILO_CUSTOM: ${{ inputs.estilo }}
         run: |
           mkdir -p "$(dirname "$SAIDA")"
           if [ "$CARTUM" = "1" ]; then export ESTILO_CARTUM=1; fi

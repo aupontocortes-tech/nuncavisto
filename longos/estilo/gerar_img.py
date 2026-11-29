@@ -6,6 +6,7 @@ from PIL import Image, ImageFilter
 ESTILO = ('photorealistic documentary photograph, natural lighting, accurate anatomy, high detail, '
           'cinematic, no text, no watermark, no logo')
 if os.environ.get('ESTILO_CARTUM'): ESTILO = 'classic 1940s theatrical cartoon style, bold black outlines, flat vivid colors, expressive character, no text, no watermark, no logo'
+if os.environ.get('ESTILO_CUSTOM'): ESTILO = os.environ['ESTILO_CUSTOM']
 UA = 'Mozilla/5.0 (NuncaVistoBot/1.0; github.com/aupontocortes-tech)'
 
 def ajustar(im, destino, cortar_marca):
