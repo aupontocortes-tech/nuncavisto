@@ -134,6 +134,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - terremoto do Alasca de 1964: chão subiu até ~11 m em 4,5 min (M9,2, maior dos EUA, 2º do mundo; afundou até 2,4 m; medido pela linha das cracas, >800 medições, Plafker USGS PP 543-I; vídeo USGS PD; formato ESCALA ABSURDA, 39,1 s, 2026-11-27)
 - urubu: cocô nas pernas para esfriar (urohidrose), intestino com ácidos que destroem antraz/botulismo/cólera, urubu-de-cabeça-vermelha sente cheiro a mais de 1,6 km e o de cabeça-preta segue e rouba (NPS NETN/Big Bend; vídeo NPS Grand Canyon + fotos NASA KSC; formato 3 COISAS SOBRE UM BICHO, 31,2 s, 2026-11-28)
 - ouro feito em colisão de estrelas de nêutrons (kilonova GW170817, 17/08/2017: tremor no espaço/ondas gravitacionais + clarão do Fermi 1,7 s depois, 130 milhões de anos-luz, NGC 4993; cada estrela com mais massa que o Sol no tamanho de uma cidade; 1 cm³ pesa mais que o Everest; sinais de ouro e platina; vídeos NASA SVS 12740/14884/11530; ESPAÇO, formato MISTÉRIO, 36,3 s, 2026-11-29)
+- cascavel-das-madeiras mãe: filhotes nascem vivos (6-12, NPS), mãe fica até 2 semanas até a 1ª troca de pele (TWRA), creches de fêmeas, filhotes seguem o cheiro da mãe até a toca (Northeastern Naturalist), chocalho até 50x/s (NPS GRCA); vídeos NPS Catoctin/Grand Canyon; formato FILMADO DE VERDADE, 35,8 s, 2026-11-29
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
