@@ -24,6 +24,6 @@ Thiago aprovou. Os próximos vídeos longos devem seguir este padrão.
 mk.py → tts2.py → inat.py + fclip.py → rl.py --dry (conferir) → go.sh → conferir ~30 quadros → mandar pro Thiago aprovar → publicar.
 
 ## IMAGEM GERADA POR IA (27/11/2026 — pedido do Thiago)
-- Só POUCAS (máx. 3 por vídeo) e só onde NÃO existe foto/vídeo real do que a narração explica (cena histórica, algo que ninguém filmou). Nunca para mostrar o animal que tem foto/vídeo real: IA erra anatomia.
+- Só POUCAS (máx. 3 por vídeo) e só onde NÃO existe foto/vídeo real do que a narração explica (cena histórica, algo que ninguém filmou, personagem animado/mascote, ou qualquer coisa que não se encontra em lugar nenhum). Nunca para mostrar o animal que tem foto/vídeo real: IA erra anatomia.
 - Gere com `gerar_img.py "prompt em inglês" saida.jpg` (Cloudflare FLUX com os Secrets CF_API_TOKEN e CF_ACCOUNT_ID; sem eles, Pollinations). Confira o quadro antes de usar: descarte se a anatomia ou a cena estiver errada.
 - Coloque na descrição: "Algumas cenas ilustrativas geradas por IA."
