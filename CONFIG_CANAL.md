@@ -133,6 +133,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - onça-parda/suçuarana que não ruge e solta piados (maior felino que ronrona; >80 kg; todos os biomas do Brasil; maior área das Américas; som real de suçuarana jovem NPS Yellowstone + câmeras NPS; formato FILMADO DE VERDADE/som real, 37,1 s, 2026-11-27)
 - terremoto do Alasca de 1964: chão subiu até ~11 m em 4,5 min (M9,2, maior dos EUA, 2º do mundo; afundou até 2,4 m; medido pela linha das cracas, >800 medições, Plafker USGS PP 543-I; vídeo USGS PD; formato ESCALA ABSURDA, 39,1 s, 2026-11-27)
 - urubu: cocô nas pernas para esfriar (urohidrose), intestino com ácidos que destroem antraz/botulismo/cólera, urubu-de-cabeça-vermelha sente cheiro a mais de 1,6 km e o de cabeça-preta segue e rouba (NPS NETN/Big Bend; vídeo NPS Grand Canyon + fotos NASA KSC; formato 3 COISAS SOBRE UM BICHO, 31,2 s, 2026-11-28)
+- Hyperion, a árvore mais alta do mundo (~116 m, achada em 2006, Redwood/Califórnia): área fechada desde 2022 após pisoteio, lixo e cocô humano; multa de US$ 5 mil e até 6 meses de cadeia; do chão não se vê o topo (NPS Redwood, NPR; vídeos NPS; formato MISTÉRIO, 39,2 s, 2026-11-29)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
