@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-11-30 | Em 1935, jogaram bombas num vulcão para salvar uma cidade
 - 2026-11-30 | Pegaram um lobo selvagem de helicóptero (e ele está bem)
 - 2026-11-29 | A Amazônia pode estar segurando os tornados
 - 2026-11-29 | Cascavel não bota ovo, e a mãe fica com os filhotes
