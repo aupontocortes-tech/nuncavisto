@@ -176,3 +176,4 @@ Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBI
 - 2026-11-29 | Cascavel não bota ovo, e a mãe fica com os filhotes (cascavel-das-madeiras, NPS; FILMADO DE VERDADE, 35,8 s)
 - 2026-11-30 | Bombardearam a lava do Mauna Loa em 1935 para salvar Hilo (10 aviões, 20 bombas de 275 kg; lava parou 6 dias depois, geólogos: coincidência; bomba achada de novo em 2020; vídeos NPS/USGS + fotos Army Air Corps/USGS; TERRA, formato MISTÉRIO, 41,8 s)
 - 2026-12-01 | Os chifres dele pesam mais que todos os ossos do corpo (carneiro-selvagem/bighorn, NPS; ANIMAIS, formato ESCALA ABSURDA, 35,8 s)
+- 2026-12-01 | Seu espirro não sai a 360 km/h (shadowgraph Tang et al. PLOS ONE, CC BY; CORPO HUMANO, formato MITO OU VERDADE, 35,3 s)
