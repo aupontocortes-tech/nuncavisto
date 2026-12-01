@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-01 | Os chifres dele pesam mais que todos os ossos do corpo
 - 2026-11-30 | Em 1935, jogaram bombas num vulcão para salvar uma cidade
 - 2026-11-30 | Pegaram um lobo selvagem de helicóptero (e ele está bem)
 - 2026-11-29 | A Amazônia pode estar segurando os tornados
