@@ -179,3 +179,4 @@ Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBI
 - 2026-12-01 | Os chifres dele pesam mais que todos os ossos do corpo (carneiro-selvagem/bighorn, NPS; ANIMAIS, formato ESCALA ABSURDA, 35,8 s)
 - 2026-12-01 | Seu espirro não sai a 360 km/h (shadowgraph Tang et al. PLOS ONE, CC BY; CORPO HUMANO, formato MITO OU VERDADE, 35,3 s)
 - 2026-12-02 | Grous criados por gente fantasiada e ensinados a migrar seguindo um ultraleve (grou-americano, só 16 em 1941; boneco de cabeça de grou; 2001 Wisconsin–Flórida ~1.900 km, 5 voltaram sozinhos; vídeo USGS Patuxent + foto USFWS; ANIMAIS, formato FILMADO DE VERDADE, 39,5 s)
+- 2026-12-02 | Se você pegar essa tartaruga no colo, ela pode morrer (tartaruga-do-deserto, bexiga-cantil, xixi de defesa; NPS; ANIMAIS, formato FILMADO DE VERDADE, 29,8 s)
