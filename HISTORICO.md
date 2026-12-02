@@ -178,3 +178,4 @@ Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBI
 - 2026-11-30 | Bombardearam a lava do Mauna Loa em 1935 para salvar Hilo (10 aviões, 20 bombas de 275 kg; lava parou 6 dias depois, geólogos: coincidência; bomba achada de novo em 2020; vídeos NPS/USGS + fotos Army Air Corps/USGS; TERRA, formato MISTÉRIO, 41,8 s)
 - 2026-12-01 | Os chifres dele pesam mais que todos os ossos do corpo (carneiro-selvagem/bighorn, NPS; ANIMAIS, formato ESCALA ABSURDA, 35,8 s)
 - 2026-12-01 | Seu espirro não sai a 360 km/h (shadowgraph Tang et al. PLOS ONE, CC BY; CORPO HUMANO, formato MITO OU VERDADE, 35,3 s)
+- 2026-12-02 | Grous criados por gente fantasiada e ensinados a migrar seguindo um ultraleve (grou-americano, só 16 em 1941; boneco de cabeça de grou; 2001 Wisconsin–Flórida ~1.900 km, 5 voltaram sozinhos; vídeo USGS Patuxent + foto USFWS; ANIMAIS, formato FILMADO DE VERDADE, 39,5 s)
