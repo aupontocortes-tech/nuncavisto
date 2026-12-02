@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-02 | Em 1935, uma parede de poeira transformou o dia em noite
 - 2026-12-02 | Se você pegar essa tartaruga no colo, ela pode morrer
 - 2026-12-02 | Criaram esses filhotes vestidos de ave, e deu certo
 - 2026-12-01 | Seu espirro não sai a 360 km/h. Filmaram para provar
