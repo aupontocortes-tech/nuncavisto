@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-03 | Os pontinhos que você vê no céu azul são seu sangue
 - 2026-12-03 | Esse morro tem um bloco de gelo por dentro
 - 2026-12-02 | Esse barulho de motor vem das asas de uma ave
 - 2026-12-02 | Em 1935, uma parede de poeira transformou o dia em noite
