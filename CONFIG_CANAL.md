@@ -144,6 +144,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - tartaruga-do-deserto que pode morrer se pegarem no colo (guarda água na bexiga como cantil, adulto passa mais de 1 ano sem beber; assustada faz xixi de defesa e perder a reserva pode ser fatal; proibido pegar, exceto para tirar da estrada; NPS Mojave/Joshua Tree; vídeos NPS JOTR; ANIMAIS, formato FILMADO DE VERDADE, 29,8 s, 2026-12-02)
 - Domingo Negro 14/04/1935 (Dust Bowl): parede de poeira de centenas de metros a 80-100 km/h virou o dia em noite, não se via a mão, carros paravam por eletricidade estática, menino perdido bateu na porta da própria casa (Tommy Peckham), 1º uso de 'Dust Bowl' (AP, 15/04/1935); NWS Norman/Dodge City; filme The Plow That Broke the Plains 1936 PD; TERRA, formato MISTÉRIO, 39,0 s, 2026-12-02
 - tetraz-de-colar (ruffed grouse) que faz som de motor batendo as asas no ar sobre um tronco (até 50 batidas em 8-10 s, mini estrondos sônicos, som grave ~40 Hz que corujas mal escutam; som real NPS Yellowstone 'Drumbeats in the Forest'; ANIMAIS, formato FILMADO DE VERDADE/som real, 38,6 s, 2026-12-02)
+- pingos: morros do Ártico com núcleo de gelo (lago seca, terra do fundo congela e o gelo empurra o chão; 'pequeno morro'; Ibyuk 49 m, ~1.300 anos, até 2,3 cm/ano, Mackay 1986; habitat de raposas; vídeos NPS/Dave Swanson; TERRA, formato ESCALA ABSURDA, 33,8 s, 2026-12-03)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
