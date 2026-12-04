@@ -147,6 +147,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - pingos: morros do Ártico com núcleo de gelo (lago seca, terra do fundo congela e o gelo empurra o chão; 'pequeno morro'; Ibyuk 49 m, ~1.300 anos, até 2,3 cm/ano, Mackay 1986; habitat de raposas; vídeos NPS/Dave Swanson; TERRA, formato ESCALA ABSURDA, 33,8 s, 2026-12-03)
 - pontinhos de luz no céu azul = glóbulos brancos passando nos capilares na frente da retina (fenômeno entóptico do campo azul/Scheerer 1924; vermelhos absorvem luz azul, brancos deixam passar; aceleram com o pulso, AAO 2023; sangue filmado na retina humana, Bedggood & Metha 2019 PLOS ONE CC BY; céu NPS Grand Canyon; CORPO HUMANO, formato MISTÉRIO, 41,4 s, 2026-12-03)
 - tatu-galinha (tatu-de-nove-bandas) que nasce sempre em quatro filhotes idênticos (1 óvulo que se divide em 4, mesmo DNA e mesmo sexo; prende a respiração até 6 min e atravessa riachos pelo fundo; pula ~1 m quando se assusta; Carnegie MNH, NPS LIRI/GUIS; fotos NPS Cumberland + NASA KSC, vídeo Machnitzki CC BY 3.0; ANIMAIS, formato 3 COISAS SOBRE UM BICHO, 34,3 s, 2026-12-04)
+- Jewel Cave / Caverna das Joias: >350 km mapeados (354,59 km, 2024) e menos de 5% da caverna (NPS: 3-5%); achada em 1900 pelos irmãos Michaud seguindo um assobio de ar; caverna que respira (fluxo de ar pela pressão) usado para calcular o tamanho; pode ser a mais longa do mundo; exploradores até 4 dias embaixo (Deep Camp); vídeos NPS JECA; TERRA, formato MISTÉRIO, 39,2 s, 2026-12-04
 
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
