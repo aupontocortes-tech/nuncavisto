@@ -146,6 +146,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - tetraz-de-colar (ruffed grouse) que faz som de motor batendo as asas no ar sobre um tronco (até 50 batidas em 8-10 s, mini estrondos sônicos, som grave ~40 Hz que corujas mal escutam; som real NPS Yellowstone 'Drumbeats in the Forest'; ANIMAIS, formato FILMADO DE VERDADE/som real, 38,6 s, 2026-12-02)
 - pingos: morros do Ártico com núcleo de gelo (lago seca, terra do fundo congela e o gelo empurra o chão; 'pequeno morro'; Ibyuk 49 m, ~1.300 anos, até 2,3 cm/ano, Mackay 1986; habitat de raposas; vídeos NPS/Dave Swanson; TERRA, formato ESCALA ABSURDA, 33,8 s, 2026-12-03)
 - pontinhos de luz no céu azul = glóbulos brancos passando nos capilares na frente da retina (fenômeno entóptico do campo azul/Scheerer 1924; vermelhos absorvem luz azul, brancos deixam passar; aceleram com o pulso, AAO 2023; sangue filmado na retina humana, Bedggood & Metha 2019 PLOS ONE CC BY; céu NPS Grand Canyon; CORPO HUMANO, formato MISTÉRIO, 41,4 s, 2026-12-03)
+- tatu-galinha (tatu-de-nove-bandas) que nasce sempre em quatro filhotes idênticos (1 óvulo que se divide em 4, mesmo DNA e mesmo sexo; prende a respiração até 6 min e atravessa riachos pelo fundo; pula ~1 m quando se assusta; Carnegie MNH, NPS LIRI/GUIS; fotos NPS Cumberland + NASA KSC, vídeo Machnitzki CC BY 3.0; ANIMAIS, formato 3 COISAS SOBRE UM BICHO, 34,3 s, 2026-12-04)
 
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
