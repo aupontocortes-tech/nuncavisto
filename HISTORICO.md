@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-04 | Mapearam 350 km dessa caverna, e não é nem 5% dela
 - 2026-12-04 | Esse bicho nasce sempre em quatro, e são clones
 - 2026-12-03 | Os pontinhos que você vê no céu azul são seu sangue
 - 2026-12-03 | Esse morro tem um bloco de gelo por dentro
