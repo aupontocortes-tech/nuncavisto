@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-06 | Uma geleira do Alasca acordou e passou a andar 100x mais rápido
 - 2026-12-05 | Dois satélites bateram no espaço, e os pedaços ainda estão lá
 - 2026-12-04 | Mapearam 350 km dessa caverna, e não é nem 5% dela
 - 2026-12-04 | Esse bicho nasce sempre em quatro, e são clones
