@@ -149,6 +149,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - tatu-galinha (tatu-de-nove-bandas) que nasce sempre em quatro filhotes idênticos (1 óvulo que se divide em 4, mesmo DNA e mesmo sexo; prende a respiração até 6 min e atravessa riachos pelo fundo; pula ~1 m quando se assusta; Carnegie MNH, NPS LIRI/GUIS; fotos NPS Cumberland + NASA KSC, vídeo Machnitzki CC BY 3.0; ANIMAIS, formato 3 COISAS SOBRE UM BICHO, 34,3 s, 2026-12-04)
 - Jewel Cave / Caverna das Joias: >350 km mapeados (354,59 km, 2024) e menos de 5% da caverna (NPS: 3-5%); achada em 1900 pelos irmãos Michaud seguindo um assobio de ar; caverna que respira (fluxo de ar pela pressão) usado para calcular o tamanho; pode ser a mais longa do mundo; exploradores até 4 dias embaixo (Deep Camp); vídeos NPS JECA; TERRA, formato MISTÉRIO, 39,2 s, 2026-12-04
 - monstro-de-gila: saliva com exendina-4 (John Eng, anos 1990) virou exenatida, aprovada em 2005, 1º remédio da família GLP-1 (a do Ozempic); GLP-1 humano some em <2 min; 3-4 refeições por ano (NPS Tonto); vídeo USGS Wessells PD + foto NPS Saguaro; ANIMAIS, formato MISTÉRIO/descoberta, 37,8 s, 2026-12-06
+- cabelo de Pele: fios de vidro vulcânico do Kīlauea (gotas de lava esticadas no ar; <1 mm de espessura, >1 m de comprimento; fontes de >300 m no episódio 23; caíram em Pāhala a ~32 km; tufos de até ~60 cm; arranham pintura de carro; USGS HVO Volcano Watch jan/2025; vídeos/fotos USGS PD; TERRA, formato FILMADO DE VERDADE, 34,1 s, 2026-12-06)
 
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
