@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-07 | Parecem cortadas com motosserra, mas são árvores de pedra
 - 2026-12-06 | No Havaí, um vulcão faz chover cabelo de vidro
 - 2026-12-06 | A saliva desse lagarto virou remédio para diabetes
 - 2026-12-06 | Uma geleira do Alasca acordou e passou a andar 100x mais rápido
