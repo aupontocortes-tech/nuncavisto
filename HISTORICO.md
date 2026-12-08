@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-08 | Cortaram essa árvore e só depois viram que tinha 4.900 anos
 - 2026-12-07 | Ele dá nó com o bico, e a fêmea pode mandar refazer
 - 2026-12-07 | Parecem cortadas com motosserra, mas são árvores de pedra
 - 2026-12-06 | No Havaí, um vulcão faz chover cabelo de vidro
