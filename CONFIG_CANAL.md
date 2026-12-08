@@ -12,6 +12,16 @@ Não coloque senhas aqui.
 - FINAL: última cena com pergunta que DIVIDE opinião ("Você entraria nesse lago?", "Você teria coragem?") — comentário empurra o vídeo. Quando der, a última frase emenda no gancho (faz assistir de novo).
 - 1º SEGUNDO (regra do Thiago, 16/11/2026, para reter o público): o vídeo COMEÇA na imagem mais impactante do vídeo inteiro, já na primeira cena, sem logo, sem tela de título, sem fade e sem cena de introdução. A primeira frase falada é a mais forte. Se a pessoa precisar de 3 segundos para entender o que é, ela já pulou. Ao montar o spec.json, a cena 1 é a imagem de maior impacto; o fato que ela mostra pode ser explicado depois, mas a imagem tem que aparecer primeiro.
 
+## DIAGNÓSTICO 08/12/2026 — VALE MAIS que regras antigas em conflito
+Dado do Studio (28 dias): quase todo Short trava em ~1.000 views, com retenção de 44% ou de 96%. Quem decide é o "continuaram assistindo" (hoje 46-51%; abaixo de 40% o vídeo some do feed). Meta: 60%+. Ou seja: o que importa são os 2 PRIMEIROS SEGUNDOS, não o meio.
+- CENA 1 (até 1,5 s): a coisa mais estranha/chocante do vídeo, GRANDE, nítida e em MOVIMENTO (vídeo, nunca foto parada; se só tiver foto, escolha outro assunto). Nada de paisagem aberta, céu, mapa ou gráfico na cena 1.
+- 1ª FRASE: até 8 palavras, com contradição ou ameaça direta a "você" ("Seu corpo faz isso 100 vezes por segundo"). Proibido abrir com nome de lugar, data ou "Cientistas...".
+- TÍTULO DA CENA 1 = mesma ideia da 1ª frase (número ou choque, até 3 palavras por linha).
+- FINAL EM LOOP OBRIGATÓRIO: a última frase termina de um jeito que a 1ª frase completa ("...e é por isso que" → volta pro gancho). A pergunta que divide opinião vem ANTES dessa última frase.
+- TEMAS QUE MAIS TRAZEM INSCRITOS: CORPO HUMANO ("você", seu corpo, bebê, sono, cérebro) e "JÁ PENSOU EM SER...?" de bicho famoso. A cada 3 Shorts, pelo menos 1 é de corpo humano (respeitando o rodízio).
+- VÍDEO LONGO: pausado. Os últimos longos tiveram 59, 72 e 415 views. Não produzir longo até o Thiago pedir.
+- NUNCA publicar o mesmo vídeo duas vezes: antes do push confira se já não existe arquivo em publicar/ e se o título não está no HISTORICO.md.
+
 ## GANCHO AUTOMÁTICO (25/11/2026) — reforço pedido pelo Thiago (retenção 48,7%, meta 60%)
 O render.py e o qc.py já forçam: voz começa no 1º instante, título e legenda já aparecem no 1º quadro, 1ª cena abre com zoom em movimento e corta em 1,4s.
 Você tem que: 1ª frase com NO MÁXIMO 12 palavras trazendo o fato mais forte; "title" da 1ª cena com NO MÁXIMO 3 palavras por linha (número ou choque, ex.: "VIVE|400 ANOS"); 1ª cena = a imagem mais impressionante do vídeo. O qc.py reprova se não cumprir.
