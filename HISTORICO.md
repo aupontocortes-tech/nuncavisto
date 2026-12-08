@@ -195,3 +195,4 @@ Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBI
 - 2026-12-02 | Grous criados por gente fantasiada e ensinados a migrar seguindo um ultraleve (grou-americano, só 16 em 1941; boneco de cabeça de grou; 2001 Wisconsin–Flórida ~1.900 km, 5 voltaram sozinhos; vídeo USGS Patuxent + foto USFWS; ANIMAIS, formato FILMADO DE VERDADE, 39,5 s)
 - 2026-12-02 | Se você pegar essa tartaruga no colo, ela pode morrer (tartaruga-do-deserto, bexiga-cantil, xixi de defesa; NPS; ANIMAIS, formato FILMADO DE VERDADE, 29,8 s)
 - 2026-12-02 | Esse barulho de motor vem das asas de uma ave (tetraz-de-colar/ruffed grouse tamborilando; som real NPS Yellowstone; ANIMAIS, formato FILMADO DE VERDADE/som real, 38,6 s)
+- 2026-12-08 | Cortaram essa árvore e só depois viram que tinha 4.900 anos (Prometeu, bristlecone de Wheeler Peak, 1964; NPS; TERRA, formato ESCALA ABSURDA, 39,4 s)
