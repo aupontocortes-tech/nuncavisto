@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-09 | Esse chão explodiu do nada, com turistas por perto
 - 2026-12-09 | O urso passa meses sem fazer xixi nem cocô
 - 2026-12-08 | Suas cordas vocais batem mais de 100 vezes por segundo
 - 2026-12-08 | Cortaram essa árvore e só depois viram que tinha 4.900 anos
