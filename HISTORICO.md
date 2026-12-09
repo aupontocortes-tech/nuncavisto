@@ -201,3 +201,4 @@ Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBI
 - 2026-12-08 | Cortaram essa árvore e só depois viram que tinha 4.900 anos (Prometeu, bristlecone de Wheeler Peak, 1964; NPS; TERRA, formato ESCALA ABSURDA, 39,4 s)
 - 2026-12-08 | Suas cordas vocais batem mais de 100 vezes por segundo (filmadas a 2.000 imagens/s, LSU CC BY + estroboscopia/ressonância 3D Fischer & Jordan CC BY + NIDCD; CORPO HUMANO, formato FILMADO DE VERDADE, 35,4 s)
 - 2026-12-09 | O urso passa meses sem fazer xixi nem cocô (hibernação: ureia vira proteína, coração 8-10/min, filhotes nascem na toca; vídeos NPS; ANIMAIS, formato 3 COISAS/FILMADO, 33,0 s)
+- 2026-12-09 | Esse chão explodiu do nada, com turistas por perto (explosões hidrotermais de Biscuit Basin, Yellowstone: 23/07/2024 passarela destruída, pedras de 1 m, ninguém ferido; 13/06/2026 nova explosão, rachadura de 18 m, poço fervendo; vídeos USGS/NPS; TERRA, formato FILMADO DE VERDADE, 39,4 s)
