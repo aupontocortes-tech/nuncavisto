@@ -166,6 +166,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - urso na hibernação: até 7 meses sem comer, beber, fazer xixi ou cocô (NPS GRSM/Katmai); coração 8-10 batidas/min; rins quase param e a ureia vira proteína; sai até 1/3 mais magro sem perder músculo nem osso; filhotes nascem e mamam na toca (230-340 g); vídeos NPS Yellowstone (Neal Herbert, Jacob W. Frank) + NPS Big South Fork 'Black Bear Biology'; ANIMAIS, formato 3 COISAS/FILMADO, 33,0 s, 2026-12-09
 - explosões hidrotermais de Biscuit Basin, Yellowstone (2024: passarela destruída, pedras de 1 m; 2026: rachadura de 18 m e poço fervendo; vídeos USGS/NPS, 2026-12-09)
 - porco-espinho norte-americano: não atira espinhos (mito), ~30 mil espinhos com farpas viradas para trás que afundam sozinhas, rabo na cara do atacante, antibiótico natural (NPS Acadia, PNAS 2012; MITO OU VERDADE, 36,9 s, 2026-12-10)
+- explosão de impacto filmada na Lua em 17/03/2013 (meteoroide de ~40 kg a ~90 mil km/h, 5 t de TNT, clarão visível a olho nu, cratera de 18,8 m achada pela LRO; >300 impactos registrados desde 2005; vídeos NASA SVS; ESPAÇO, formato FILMADO DE VERDADE, 39,0 s, 2026-12-10)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
