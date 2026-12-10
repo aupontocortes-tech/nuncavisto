@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-10 | Uma pedra explodiu na Lua, e a NASA filmou
 - 2026-12-10 | Uma pedra explodiu na Lua, e a NASA filmou (impacto de 17/03/2013 no Mare Imbrium: ~40 kg, ~90 mil km/h, 5 t de TNT, clarão a olho nu ~1 s, cratera de 18,8 m achada pela LRO, >300 impactos desde 2005; NASA SVS 11806/4242/11278/4505; ESPAÇO, formato FILMADO DE VERDADE, 39,0 s)
 - 2026-12-10 | O porco-espinho não atira espinhos, e é pior
 - 2026-12-09 | Esse chão explodiu do nada, com turistas por perto
