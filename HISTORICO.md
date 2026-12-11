@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-11 | Apertaram a mão do bebê, e ele abriu a boca
 - 2026-12-11 | Apertaram a mão do bebê, e ele abriu a boca (reflexos de recém-nascido: Babkin — apertar as palmas abre a boca, some até o 5º mês; Moro — abre os braços e puxa de volta; preensão quase aguenta o próprio peso, herança dos primatas; MedlinePlus, PubMed 23953951/22778756, Cleveland Clinic; vídeos Commons CC BY-SA/CC0; CORPO HUMANO, formato 3 COISAS/FILMADO, 35,8 s)
 - 2026-12-10 | Uma pedra explodiu na Lua, e a NASA filmou
 - 2026-12-10 | Uma pedra explodiu na Lua, e a NASA filmou (impacto de 17/03/2013 no Mare Imbrium: ~40 kg, ~90 mil km/h, 5 t de TNT, clarão a olho nu ~1 s, cratera de 18,8 m achada pela LRO, >300 impactos desde 2005; NASA SVS 11806/4242/11278/4505; ESPAÇO, formato FILMADO DE VERDADE, 39,0 s)
