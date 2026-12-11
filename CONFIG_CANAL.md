@@ -167,6 +167,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - explosões hidrotermais de Biscuit Basin, Yellowstone (2024: passarela destruída, pedras de 1 m; 2026: rachadura de 18 m e poço fervendo; vídeos USGS/NPS, 2026-12-09)
 - porco-espinho norte-americano: não atira espinhos (mito), ~30 mil espinhos com farpas viradas para trás que afundam sozinhas, rabo na cara do atacante, antibiótico natural (NPS Acadia, PNAS 2012; MITO OU VERDADE, 36,9 s, 2026-12-10)
 - explosão de impacto filmada na Lua em 17/03/2013 (meteoroide de ~40 kg a ~90 mil km/h, 5 t de TNT, clarão visível a olho nu, cratera de 18,8 m achada pela LRO; >300 impactos registrados desde 2005; vídeos NASA SVS; ESPAÇO, formato FILMADO DE VERDADE, 39,0 s, 2026-12-10)
+- reflexos de recém-nascido: Babkin (aperta as palmas, abre a boca; some até o 5º mês), Moro (abre os braços e puxa como abraço), preensão que quase aguenta o próprio peso, herança de primatas (MedlinePlus, PubMed; vídeos Commons Sage Ross/Keller CC BY-SA; CORPO HUMANO, formato 3 COISAS, 35,8 s, 2026-12-11)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
