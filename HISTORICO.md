@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-13 | Um terremoto a 2.400 km fez ondas nesse buraco no deserto
 - 2026-12-12 | Ele come cacto com espinho e tudo, e não é porco
 - 2026-12-11 | Apertaram a mão do bebê, e ele abriu a boca
 - 2026-12-11 | Apertaram a mão do bebê, e ele abriu a boca (reflexos de recém-nascido: Babkin — apertar as palmas abre a boca, some até o 5º mês; Moro — abre os braços e puxa de volta; preensão quase aguenta o próprio peso, herança dos primatas; MedlinePlus, PubMed 23953951/22778756, Cleveland Clinic; vídeos Commons CC BY-SA/CC0; CORPO HUMANO, formato 3 COISAS/FILMADO, 35,8 s)
