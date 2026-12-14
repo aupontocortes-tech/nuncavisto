@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-14 | No deserto, a enchente pode chegar com o céu azul
 - 2026-12-13 | Suas orelhas se mexem sozinhas, e você nem percebe
 - 2026-12-13 | Um terremoto a 2.400 km fez ondas nesse buraco no deserto
 - 2026-12-12 | Ele come cacto com espinho e tudo, e não é porco
