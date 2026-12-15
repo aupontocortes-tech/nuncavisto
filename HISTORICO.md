@@ -215,3 +215,5 @@ Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBI
 - 2026-12-10 | O porco-espinho não atira espinhos, e é pior (mito; ~30 mil espinhos, farpas viradas para trás que afundam com o movimento do bicho ferido, rabo na cara do atacante, antibiótico natural; NPS Acadia + PNAS 2012; vídeos NPS + Tyler Savitski CC BY-SA; ANIMAIS, formato MITO OU VERDADE, 36,9 s)
 - 2026-12-12 | Ele come cacto com espinho e tudo, e não é porco (caititu/cateto, NPS; ANIMAIS, formato FILMADO DE VERDADE, 32,1 s)
 - 2026-12-13 | Um terremoto a 2.400 km fez ondas nesse buraco no deserto (Devils Hole, seiche do terremoto do México 2022; peixe mais raro do mundo; vídeos NPS/USGS; TERRA, formato MISTÉRIO, 42,2 s)
+- 2026-12-14 | No deserto, a enchente pode chegar com o céu azul (enchente-relâmpago em cânions, NPS; TERRA)
+- 2026-12-15 | Esse bicho tem as tripas dentro das pernas (aranha-do-mar/picnogônido: não é aranha, órgãos e tripa nas pernas, sem pulmão, oxigênio pela casca, tripa espalha o oxigênio (Woods 2017), suga a presa, pai carrega os ovos, >50 cm; vídeos NOAA Ocean Exploration; OCEANO, formato 3 COISAS SOBRE UM BICHO, 32,1 s)

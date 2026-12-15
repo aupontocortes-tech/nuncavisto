@@ -171,6 +171,8 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - caititu/cateto (Pecari tajacu) que come cacto com espinho e tudo (dentes de ~5 cm, às vezes pisa para amassar espinhos; não é porco, família Tayassuidae; quase não enxerga, bando se reconhece esfregando o pescoço na glândula de cheiro perto do rabo; vive quase sem beber água; vídeo NPS Grand Canyon Rader Lane + fotos NPS Big Bend; ANIMAIS, formato FILMADO DE VERDADE, 32,1 s, 2026-12-12)
 - Buraco do Diabo / Devils Hole: terremoto 7,6 no México (19/09/2022) fez ondas de ~1,2 m 5 min depois a ~2.400 km; caverna >150 m de fundo nunca mapeado; Japão/Indonésia/Chile também; peixe mais raro do mundo (pupfish), só 35 em 2013 (NPS; vídeos NPS/USGS; TERRA, formato MISTÉRIO, 42,2 s, 2026-12-13)
 - orelhas humanas que ainda tentam se mexer: músculos vestigiais da orelha se ativam sozinhos para o lado do som (bebê chorando, passos), movimento < 1 mm filmado e ampliado, 'fóssil neural' de ~25 milhões de anos (Strauss et al. 2020 eLife CC BY; Frontiers 2025; cervo NPS Glacier; CORPO HUMANO, formato MISTÉRIO/FILMADO, 39,1 s, 2026-12-13)
+- enchente-relâmpago no deserto com céu azul (NPS, TERRA, 2026-12-14)
+- aranha-do-mar/picnogônido: tripas e órgãos dentro das pernas, oxigênio pela casca, tripa faz papel de coração, pai carrega os ovos (NOAA Ocean Exploration + Woods 2017; OCEANO, 3 COISAS, 32,1 s, 2026-12-15)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
