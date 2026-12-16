@@ -173,6 +173,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - orelhas humanas que ainda tentam se mexer: músculos vestigiais da orelha se ativam sozinhos para o lado do som (bebê chorando, passos), movimento < 1 mm filmado e ampliado, 'fóssil neural' de ~25 milhões de anos (Strauss et al. 2020 eLife CC BY; Frontiers 2025; cervo NPS Glacier; CORPO HUMANO, formato MISTÉRIO/FILMADO, 39,1 s, 2026-12-13)
 - enchente-relâmpago no deserto com céu azul (NPS, TERRA, 2026-12-14)
 - aranha-do-mar/picnogônido: tripas e órgãos dentro das pernas, oxigênio pela casca, tripa faz papel de coração, pai carrega os ovos (NOAA Ocean Exploration + Woods 2017; OCEANO, 3 COISAS, 32,1 s, 2026-12-15)
+- píton-birmanesa dos Everglades caçada com 'cobras espiãs' (machos com rádio levam às fêmeas; fêmea de 5,36 m e 87 ovos em 2012; guaxinins -99,3%; vídeos USGS/NPS; ANIMAIS, MISTÉRIO, 33,8 s, 2026-12-16)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
