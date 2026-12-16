@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-16 | Pra achar essa cobra, usaram outra cobra como espiã
 - 2026-12-15 | Esse bicho tem as tripas dentro das pernas
 - 2026-12-14 | No deserto, a enchente pode chegar com o céu azul
 - 2026-12-13 | Suas orelhas se mexem sozinhas, e você nem percebe
