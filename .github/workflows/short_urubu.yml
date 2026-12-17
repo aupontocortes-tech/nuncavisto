@@ -1,0 +1,26 @@
+name: Publicar Short do urubu (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      short:
+        description: 'id do short (01 a 06)'
+        required: true
+concurrency: short-urubu
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q google-api-python-client google-auth google-auth-httplib2
+      - name: publicar
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+        run: python3 shorts_urubu/publicar.py "${{ github.event.inputs.short }}"
+      - name: gravar estado
+        run: |
+          git config user.name "publicador-nv"; git config user.email "actions@users.noreply.github.com"
+          git add shorts_urubu/*/meta.json && (git commit -qm "Short do urubu publicado" && for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; done) || true
