@@ -175,6 +175,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - aranha-do-mar/picnogônido: tripas e órgãos dentro das pernas, oxigênio pela casca, tripa faz papel de coração, pai carrega os ovos (NOAA Ocean Exploration + Woods 2017; OCEANO, 3 COISAS, 32,1 s, 2026-12-15)
 - píton-birmanesa dos Everglades caçada com 'cobras espiãs' (machos com rádio levam às fêmeas; fêmea de 5,36 m e 87 ovos em 2012; guaxinins -99,3%; vídeos USGS/NPS; ANIMAIS, MISTÉRIO, 33,8 s, 2026-12-16)
 - estrada Going-to-the-Sun (Parque Glacier) sob até ~24 m de neve na Big Drift (NPS 2014/2016), limpeza de abril a maio/junho com previsão de avalanches (USGS), 24 avalanches em junho de 2014 (NPS); vídeos NPS; TERRA, formato ESCALA ABSURDA, 37,8 s, 2026-12-17
+- cigarras periódicas (Brood X): 17 anos enterradas sugando seiva das raízes, saem com o solo a ~18 °C (64 °F), >1 milhão por acre, troca de pele (adulto sai quase branco), predadores não dão conta, filhotes caem e se enterram de novo (USDA FS, NPS, UConn; vídeos NPS Gettysburg + Catoctin; ANIMAIS, formato FILMADO DE VERDADE, 35,4 s, 2026-12-17)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
