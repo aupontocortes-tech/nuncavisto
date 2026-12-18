@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-18 | Quem esculpiu essas torres de pedra foi o gelo
 - 2026-12-17 | 17 anos enterrada pra viver só algumas semanas
 - 2026-12-17 | Essa estrada fica sob 24 metros de neve todo inverno
 - 2026-12-16 | Pra achar essa cobra, usaram outra cobra como espiã
