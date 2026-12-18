@@ -176,6 +176,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - píton-birmanesa dos Everglades caçada com 'cobras espiãs' (machos com rádio levam às fêmeas; fêmea de 5,36 m e 87 ovos em 2012; guaxinins -99,3%; vídeos USGS/NPS; ANIMAIS, MISTÉRIO, 33,8 s, 2026-12-16)
 - estrada Going-to-the-Sun (Parque Glacier) sob até ~24 m de neve na Big Drift (NPS 2014/2016), limpeza de abril a maio/junho com previsão de avalanches (USGS), 24 avalanches em junho de 2014 (NPS); vídeos NPS; TERRA, formato ESCALA ABSURDA, 37,8 s, 2026-12-17
 - cigarras periódicas (Brood X): 17 anos enterradas sugando seiva das raízes, saem com o solo a ~18 °C (64 °F), >1 milhão por acre, troca de pele (adulto sai quase branco), predadores não dão conta, filhotes caem e se enterram de novo (USDA FS, NPS, UConn; vídeos NPS Gettysburg + Catoctin; ANIMAIS, formato FILMADO DE VERDADE, 35,4 s, 2026-12-17)
+- torres de pedra (hoodoos) do Bryce Canyon esculpidas pelo gelo: água congela em >170 noites/ano, cresce ~9% e racha a pedra; chuva ácida dissolve o cimento; queda de 400-500 t na trilha Wall Street em 2006 sem feridos; borda recua até ~1,2 m por século (1-4 pés) (NPS BRCA; vídeos NPS Wall Street/Mossy Cave/Two Bridges/Navajo Loop + fotos NPS; TERRA, formato FILMADO DE VERDADE, 37,0 s, 2026-12-18)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
