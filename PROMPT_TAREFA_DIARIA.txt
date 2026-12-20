@@ -33,8 +33,7 @@ IMAGENS (só material REAL e com uso permitido; NUNCA IA, NUNCA vídeo de outros
 - Prefira VÍDEO com movimento; imagem parada só como complemento (o render dá zoom lento). Cena que não mostra exatamente o fato narrado = selo "IMAGEM ILUSTRATIVA".
 - Faça uma folha de contato (frames a cada 2-3s com o tempo) dos vídeos para escolher trechos e o foco horizontal. Sem marcas d'água, sem textos/legendas grandes queimados no vídeo.
 
-ROTEIRO (pt-BR, 35-45s, ~90-110 palavras, uma cena por frase, 6 a 9 cenas):
-GANCHO no 1º segundo (pergunta ou fato chocante, sem "olá") -> fatos concretos (números, nomes, lugares) -> o MOMENTO MAIS SURPREENDENTE perto do fim -> pergunta para comentar + "segue o canal pra ver o que você nunca viu". Linguagem simples, direta, sem exagero. O vídeo tem que ENTREGAR o que o gancho promete.
+ROTEIRO (pt-BR): siga o "FORMATO NOVO DE SHORT (20/12/2026)" do CONFIG_CANAL.md, que vale mais que qualquer outra regra: 25-35 s (70-85 palavras), gancho de até 12 palavras, cena a cada 2-3 s, virada aos 10-12 s, resposta antes do fim, "Segue o Nunca Visto." e final em loop, SEM pergunta no fim. Só animal com reviravolta. O vídeo tem que ENTREGAR o que o gancho promete.
 
 MONTAGEM:
 - spec.json: {"scenes":[{"text","src","start","focus","title","title_color","badge","cta"}], "credit": "Imagens: NASA / NOAA ... • Nunca Visto", "pron": {"palavra":"pronúncia"}}

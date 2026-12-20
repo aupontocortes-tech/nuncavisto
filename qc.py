@@ -8,9 +8,10 @@ erros = []
 SC = spec['scenes']; pal = sum(len(s['text'].split()) for s in SC)
 wps = pal / max(T['dur'], 1)   # palavras por segundo do vídeo inteiro (com as pausas)
 if wps > 2.85: erros.append(f'fala rápida demais: {wps:.2f} palavras/s no vídeo (máx. 2,8). Corte palavras ou divida frases.')
-if not (25 <= T['dur'] <= 52): erros.append(f'duração {T["dur"]:.1f}s fora de 25-50s.')
+if not (24 <= T['dur'] <= 37): erros.append(f'duração {T["dur"]:.1f}s fora de 25-35s (formato novo).')
 if not (6 <= len(SC) <= 12): erros.append(f'{len(SC)} cenas (use 8 a 10).')
-if not SC[-1]['text'].strip().endswith('?'): erros.append('a última cena tem que terminar com uma pergunta para comentar.')
+if SC[-1]['text'].strip().endswith('?'): erros.append('formato novo: o final é em loop, sem pergunta pro público.')
+if sum(len(x['text'].split()) for x in SC) > 90: erros.append('roteiro com mais de 90 palavras (formato novo: 70 a 85).')
 if not any(s.get('impacto') for s in SC): erros.append('marque "impacto": true na cena do fato mais surpreendente.')
 for i, s in enumerate(SC):
     if len(s['text'].split()) > 22: erros.append(f'cena {i + 1} longa demais ({len(s["text"].split())} palavras): divida em duas.')

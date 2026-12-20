@@ -2,6 +2,24 @@
 
 Não coloque senhas aqui.
 
+## FORMATO NOVO DE SHORT (20/12/2026) — VALE MAIS que QUALQUER regra antiga em conflito (final com pergunta, "cta", duração, ritmo)
+Motivo: 168 Shorts, quase todos travados em ~1.000 views, sem tema que ganhe. Só a píton-espiã passou (3.798): ANIMAL com reviravolta. Paisagem/lugar dos EUA/geologia sem bicho flopa (5 a 1.000). Meta: passar de 60% em "continuaram assistindo".
+- Duração: 25 a 35 s (70 a 85 palavras), voz do Antonio desde o 1º frame. Cortar pausas acima de 0,5 s.
+- Cena: troca a cada 2 a 3 s, só clipe em movimento (se só houver foto, troque de tema).
+- 0-2 s GANCHO: até 12 palavras, a parte mais absurda + a cena mais forte do vídeo.
+- 2-10 s CONTEXTO: onde, quem e um número concreto.
+- 10-12 s VIRADA: troca de cena com whoosh ("e o pior é que...", "mas o motivo é outro").
+- 12-25 s RESPOSTA: entrega o que o gancho prometeu (nunca prometer e não entregar).
+- 25-28 s: "Segue o Nunca Visto." (falado, curto; NÃO usar "cta": true nem nada vermelho).
+- 28-30 s LOOP: a última frase emenda na primeira. SEM pergunta pro público (vale mais que o "final com pergunta" antigo).
+- Tela: clipe em ~80% da altura com faixa borrada fina; texto do topo = gancho resumido (Anton, branco + ciano/amarelo/laranja); legenda GRANDE de até 3 palavras com a palavra-chave em amarelo; nada vermelho.
+- Som: trilha baixa que muda na virada, 1 whoosh e 1 stinger.
+- Título: o bicho no começo + a reviravolta, 5 a 8 palavras (ex.: "Pra achar essa cobra, usaram outra cobra como espiã").
+- TEMAS: só ANIMAL com algo extremo/estranho/reviravolta (cobras, tubarões, predadores, bicho que vive muito, bicho que faz algo inesperado). Corpo humano só se tiver reviravolta forte. CORTADO: lugar, paisagem, geologia, clima, espaço sem bicho ou pessoa. O rodízio de categorias antigo fica SUSPENSO durante o teste.
+- Cada tema só vale se houver clipe REAL em movimento e liberado; se não houver, pule para o próximo da lista de SUGESTÕES.
+- TESTE: 1 semana (até 27/12/2026), 1 Short por dia nesse formato. Anote no HISTORICO.md "formato NOVO 20/12". Comparar views com a média antiga (~1.000).
+- O qc.py já foi ajustado a este formato (25-36 s, sem pergunta obrigatória no fim).
+
 ## QUALIDADE (desde 04/11/2026 — meta: sair dos 300-1.000 views)
 - VOZ: o tts_lines.py agora usa uma voz neural natural (sozinho). Não mude. Se a voz neural falhar, NÃO publique (nunca usar a voz antiga piper, que é robótica) — tente de novo mais tarde e avise no relatório. Escreva o roteiro como fala: frases curtas e naturais, com vírgula e reticências onde se respira; nada de frase em lista ou telegráfica.
 - EFEITOS: o render.py já coloca um "whoosh" em toda troca de cena. No spec.json marque "impacto": true na cena do FATO MAIS SURPREENDENTE (só 1) e, quando combinar, "efeito": explosao | trovao | agua | vento | coracao | grave | brilho na cena certa.
@@ -50,6 +68,21 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - RODÍZIO FIXO (depois da pausa): olhe a categoria do ÚLTIMO vídeo no HISTORICO.md e faça a próxima desta ordem: TERRA (vulcão, raio, caverna, deserto, fenômeno) → ANIMAL → CORPO HUMANO → OCEANO → ANIMAL → ESPAÇO (perigo/absurdo) → volta pra TERRA.
 
 ## SUGESTÕES DE VÍDEO
+- [ ] (FORMATO NOVO 20/12) píton com 122 ovos. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) cães farejadores de píton. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o bisão que fere mais gente que o urso. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) a lampreia caçada com o próprio cheiro. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) a tartaruga-jacaré que pesca com a língua. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o peixe-cobra que respira ar. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o sapo que congela e volta a viver. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o esquilo com o sangue abaixo de zero. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o urso que come 40 mil mariposas. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o elefante-marinho que dorme afundando. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) o caranguejo de sangue azul. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) a areia que é cocô de peixe. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) as moscas estéreis contra a bicheira. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) a carpa que trocou de nome. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [ ] (FORMATO NOVO 20/12) a coruja que imita cascavel. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] Crie um vídeo hiper-realista inspirado na gameplay de GTA 6. A câmera está no banco de trás de um carro, com uma pessoa gravando pelo celular a movimentação das ruas de Vice City. Trânsito, carros esportivos, pedestres e iluminação natural de Miami. Estilo cinematográfico, câmera de celular na mão, (12/11/2026)
 - [x] PEDIDO DO THIAGO (fazer no PRÓXIMO vídeo, vale mais que o rodízio e a regra de espaço): COMPARAÇÃO DO TAMANHO DOS PLANETAS DO SISTEMA SOLAR. Gancho: muita gente acha que a Terra é um dos maiores planetas, mas 4 planetas são MUITO maiores (Júpiter, Saturno, Urano, Netuno). Mostre em ordem crescente: Mercúrio, Marte, Vênus, Terra (a maior das rochosas), Netuno, Urano, Saturno, Júpiter. NÃO inclua o Sol (o Thiago pediu: todo mundo já sabe que ele é o maior); o vídeo termina em Júpiter, o maior planeta. Use números simples e confirmados na NASA (ex.: quantas Terras cabem lado a lado no diâmetro de Júpiter; quantas Terras cabem dentro dele). Use imagens/vídeos REAIS da NASA de cada planeta e, se achar, a ilustração oficial da NASA de comparação de tamanhos (selo IMAGEM ILUSTRATIVA). Pode durar ATÉ 75 SEGUNDOS para explicar tudo direito (só neste vídeo, a regra de 28-40s não vale).
 - [x] Sugestão de vídeo para hoje: BURACO NEGRO engolindo uma estrela (evento de ruptura por maré). Gancho de medo no 1º segundo. Use vídeo/simulação de alta qualidade da NASA SVS ou ESO com selo "IMAGEM ILUSTRATIVA". (01/11/2026)
