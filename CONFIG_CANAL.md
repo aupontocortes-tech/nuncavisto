@@ -78,7 +78,7 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - [ ] (FORMATO NOVO 20/12) o esquilo com o sangue abaixo de zero. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o urso que come 40 mil mariposas. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o elefante-marinho que dorme afundando. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
-- [ ] (FORMATO NOVO 20/12) o caranguejo de sangue azul. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [x] (FORMATO NOVO 20/12) o caranguejo de sangue azul. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a areia que é cocô de peixe. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) as moscas estéreis contra a bicheira. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a carpa que trocou de nome. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
@@ -210,6 +210,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - estrada Going-to-the-Sun (Parque Glacier) sob até ~24 m de neve na Big Drift (NPS 2014/2016), limpeza de abril a maio/junho com previsão de avalanches (USGS), 24 avalanches em junho de 2014 (NPS); vídeos NPS; TERRA, formato ESCALA ABSURDA, 37,8 s, 2026-12-17
 - cigarras periódicas (Brood X): 17 anos enterradas sugando seiva das raízes, saem com o solo a ~18 °C (64 °F), >1 milhão por acre, troca de pele (adulto sai quase branco), predadores não dão conta, filhotes caem e se enterram de novo (USDA FS, NPS, UConn; vídeos NPS Gettysburg + Catoctin; ANIMAIS, formato FILMADO DE VERDADE, 35,4 s, 2026-12-17)
 - torres de pedra (hoodoos) do Bryce Canyon esculpidas pelo gelo: água congela em >170 noites/ano, cresce ~9% e racha a pedra; chuva ácida dissolve o cimento; queda de 400-500 t na trilha Wall Street em 2006 sem feridos; borda recua até ~1,2 m por século (1-4 pés) (NPS BRCA; vídeos NPS Wall Street/Mossy Cave/Two Bridges/Navajo Loop + fotos NPS; TERRA, formato FILMADO DE VERDADE, 37,0 s, 2026-12-18)
+- caranguejo-ferradura (límulo): não é caranguejo, parente de aranhas e escorpiões; sangue com cobre que fica azul no ar e vira gel com toxina de bactéria (LAL), usado para testar vacinas e remédios injetáveis; milhares nas praias em maio e junho (USFWS, NOAA Ocean Today, NPS; vídeo NOAA Ocean Today Field Report Delaware Bay; ANIMAIS, formato NOVO 20/12, 29,6 s, 2026-12-20)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
