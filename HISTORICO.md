@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-21 | Esse bicho dorme de cabeça pra baixo, afundando no mar
 - 2026-12-20 | Esse bicho tem sangue azul, e ele protege sua vacina
 - 2026-12-19 | Esse bicho corre de um predador extinto há 12 mil anos
 - 2026-12-18 | Quem esculpiu essas torres de pedra foi o gelo
