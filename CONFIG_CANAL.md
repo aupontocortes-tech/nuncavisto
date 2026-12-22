@@ -78,7 +78,7 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - [ ] (FORMATO NOVO 20/12) o bisão que fere mais gente que o urso. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a lampreia caçada com o próprio cheiro. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a tartaruga-jacaré que pesca com a língua. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
-- [ ] (FORMATO NOVO 20/12) o peixe-cobra que respira ar. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [x] (FORMATO NOVO 20/12) o peixe-cobra que respira ar. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o sapo que congela e volta a viver. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o esquilo com o sangue abaixo de zero. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o urso que come 40 mil mariposas. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
@@ -219,6 +219,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - elefante-marinho que dorme ~2 h/dia no mar e até 10 h na praia; cochilos de ~10 min em mergulhos de 30 min; no sono REM vira de cabeça pra baixo e desce girando como folha (espiral do sono); foge de tubarões e orcas; viagens de até 8 meses (Kendall-Bar 2023 Science, UCSC/NSF; vídeos NPS Point Reyes, cenas do mar ilustrativas; ANIMAIS, formato NOVO 20/12, 34,5 s, 2026-12-21)
 - peixe-papagaio que faz cocô de areia branca (raspa algas do coral, 2ª fileira de dentes na garganta tritura, ~450 kg/ano por peixe grande, praias brancas do Havaí; NOAA; vídeo NOAA Earth Is Blue wk303 + praia NPS Dry Tortugas ilustrativa; ANIMAIS, formato NOVO 20/12, 33,6 s, 2026-12-21)
 - moscas estéreis contra a bicheira (Cochliomyia hominivorax): aviões soltam milhões no Texas; pupas esterilizadas por radiação; fêmea acasala 1 vez; erradicada nos EUA em 1966, voltou em 03/06/2026 (USDA APHIS/NAL; vídeos USDA via DVIDS PD; ANIMAIS, formato NOVO 20/12, 28,1 s, 2026-12-22)
+- peixe-cobra-do-norte / snakehead (Channa argus): anda na grama com corpo + nadadeiras, até 4 dias fora d'água, respira ar e pode se afogar se não subir; >85 cm; >1.200 retirados de um laguinho atrás de shopping em Crofton, Maryland, 2002 (USGS NAS/Circular 1251, FWS; vídeos Bressman 2019 IOB CC BY 4.0; ANIMAIS, formato NOVO 20/12, 28,2 s, 2026-12-22)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
