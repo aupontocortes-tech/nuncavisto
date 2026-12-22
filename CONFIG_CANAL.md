@@ -85,7 +85,7 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - [x] (FORMATO NOVO 20/12) o elefante-marinho que dorme afundando. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [x] (FORMATO NOVO 20/12) o caranguejo de sangue azul. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [x] (FORMATO NOVO 20/12) a areia que é cocô de peixe. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
-- [ ] (FORMATO NOVO 20/12) as moscas estéreis contra a bicheira. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [x] (FORMATO NOVO 20/12) as moscas estéreis contra a bicheira. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a carpa que trocou de nome. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a coruja que imita cascavel. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] Crie um vídeo hiper-realista inspirado na gameplay de GTA 6. A câmera está no banco de trás de um carro, com uma pessoa gravando pelo celular a movimentação das ruas de Vice City. Trânsito, carros esportivos, pedestres e iluminação natural de Miami. Estilo cinematográfico, câmera de celular na mão, (12/11/2026)
@@ -218,6 +218,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - caranguejo-ferradura (límulo): não é caranguejo, parente de aranhas e escorpiões; sangue com cobre que fica azul no ar e vira gel com toxina de bactéria (LAL), usado para testar vacinas e remédios injetáveis; milhares nas praias em maio e junho (USFWS, NOAA Ocean Today, NPS; vídeo NOAA Ocean Today Field Report Delaware Bay; ANIMAIS, formato NOVO 20/12, 29,6 s, 2026-12-20)
 - elefante-marinho que dorme ~2 h/dia no mar e até 10 h na praia; cochilos de ~10 min em mergulhos de 30 min; no sono REM vira de cabeça pra baixo e desce girando como folha (espiral do sono); foge de tubarões e orcas; viagens de até 8 meses (Kendall-Bar 2023 Science, UCSC/NSF; vídeos NPS Point Reyes, cenas do mar ilustrativas; ANIMAIS, formato NOVO 20/12, 34,5 s, 2026-12-21)
 - peixe-papagaio que faz cocô de areia branca (raspa algas do coral, 2ª fileira de dentes na garganta tritura, ~450 kg/ano por peixe grande, praias brancas do Havaí; NOAA; vídeo NOAA Earth Is Blue wk303 + praia NPS Dry Tortugas ilustrativa; ANIMAIS, formato NOVO 20/12, 33,6 s, 2026-12-21)
+- moscas estéreis contra a bicheira (Cochliomyia hominivorax): aviões soltam milhões no Texas; pupas esterilizadas por radiação; fêmea acasala 1 vez; erradicada nos EUA em 1966, voltou em 03/06/2026 (USDA APHIS/NAL; vídeos USDA via DVIDS PD; ANIMAIS, formato NOVO 20/12, 28,1 s, 2026-12-22)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
