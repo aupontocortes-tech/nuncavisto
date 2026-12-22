@@ -5,6 +5,7 @@ Não coloque senhas aqui.
 ## AJUSTES APROVADOS PELO THIAGO NO APP — VALEM MAIS que qualquer outra regra deste arquivo em conflito
 TESTE = em teste, siga em todo vídeo novo. FIXO = já deu certo, continue seguindo.
 - [TESTE] GANCHO: a primeira frase tem no máximo 8 palavras (antes eram 12) e já diz a coisa mais absurda que o bicho faz. O 1º quadro mostra o bicho fazendo isso. <!--ajuste nv-gancho-1 2026-12-21 46.83-->
+- [TESTE] DURAÇÃO: faça os Shorts com 25 a 28 segundos (antes ia até 35). Corte contexto, nunca a resposta do gancho. <!--ajuste nv-ret-1 2026-12-21 59-->
 
 ## FORMATO NOVO DE SHORT (20/12/2026) — VALE MAIS que QUALQUER regra antiga em conflito (final com pergunta, "cta", duração, ritmo)
 Motivo: 168 Shorts, quase todos travados em ~1.000 views, sem tema que ganhe. Só a píton-espiã passou (3.798): ANIMAL com reviravolta. Paisagem/lugar dos EUA/geologia sem bicho flopa (5 a 1.000). Meta: passar de 60% em "continuaram assistindo".
