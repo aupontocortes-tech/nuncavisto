@@ -220,6 +220,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - peixe-papagaio que faz cocô de areia branca (raspa algas do coral, 2ª fileira de dentes na garganta tritura, ~450 kg/ano por peixe grande, praias brancas do Havaí; NOAA; vídeo NOAA Earth Is Blue wk303 + praia NPS Dry Tortugas ilustrativa; ANIMAIS, formato NOVO 20/12, 33,6 s, 2026-12-21)
 - moscas estéreis contra a bicheira (Cochliomyia hominivorax): aviões soltam milhões no Texas; pupas esterilizadas por radiação; fêmea acasala 1 vez; erradicada nos EUA em 1966, voltou em 03/06/2026 (USDA APHIS/NAL; vídeos USDA via DVIDS PD; ANIMAIS, formato NOVO 20/12, 28,1 s, 2026-12-22)
 - peixe-cobra-do-norte / snakehead (Channa argus): anda na grama com corpo + nadadeiras, até 4 dias fora d'água, respira ar e pode se afogar se não subir; >85 cm; >1.200 retirados de um laguinho atrás de shopping em Crofton, Maryland, 2002 (USGS NAS/Circular 1251, FWS; vídeos Bressman 2019 IOB CC BY 4.0; ANIMAIS, formato NOVO 20/12, 28,2 s, 2026-12-22)
+- morcego-vampiro (Desmodus rotundus) que regurgita sangue na boca da companheira faminta, mesmo sem parentesco; 2-3 noites sem comer pode matar; quem negou pode ficar sem (Carter & Wilkinson, NatGeo/NPR; vídeos Gerald Carter figshare 2067417 e PLOS Biology 2021, CC BY 4.0; ANIMAIS, formato NOVO 20/12, 27,3 s, 2026-12-23)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
