@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-23 | Esse morcego vomita sangue pra salvar a amiga
 - 2026-12-23 | O que há no olho do furacão Melissa?
 - 2026-12-22 | Esse peixe anda na grama e pode se afogar
 - 2026-12-22 | Estão jogando milhões de moscas de avião, e é de propósito
