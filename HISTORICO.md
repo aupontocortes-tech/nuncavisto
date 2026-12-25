@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-25 | Essa cobra é caçada com ratos jogados de helicóptero
 - 2026-12-24 | Esse peixe pula na cara das pessoas, e trocaram o nome dele
 - 2026-12-23 | Esse morcego vomita sangue pra salvar a amiga
 - 2026-12-23 | O que há no olho do furacão Melissa?
