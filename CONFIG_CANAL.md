@@ -2,6 +2,15 @@
 
 Não coloque senhas aqui.
 
+## ESTRATÉGIA DE RETENÇÃO (26/12/2026, pedida pelo Thiago) — VALE MAIS que qualquer regra em conflito
+Dado do Analytics: o formato novo de 20/12 subiu a retenção média de 40-52% para 54-72%. Melhores: píton-espiã 72% (3.820 views), sangue azul 72%, dorme afundando 68%, come cacto 65%, moscas de avião 61%.
+- O FORMATO NOVO DE SHORT (20/12) passa a ser FIXO (o teste acabou).
+- TEMA: preferir ANIMAL + reviravolta que envolve GENTE (usado como espião, caçado de um jeito estranho, a ciência depende dele, solto de avião). Se não houver, animal com comportamento extremo. Sem paisagem, lugar ou espaço sem bicho.
+- TÍTULO: usar o NOME do bicho e a reviravolta ("O morcego que divide sangue pra salvar a amiga"). PROIBIDO começar com "Esse bicho", "Esse peixe" ou "Essa".
+- 1º SEGUNDO: o momento mais impressionante, em movimento e de perto; 1ª frase com até 8 palavras.
+- DESCRIÇÃO: 1 pergunta fácil de responder. No vídeo continua sem pergunta no final.
+- Vídeo longo continua pausado.
+
 ## AJUSTES APROVADOS PELO THIAGO NO APP — VALEM MAIS que qualquer outra regra deste arquivo em conflito
 TESTE = em teste, siga em todo vídeo novo. FIXO = já deu certo, continue seguindo.
 - [TESTE] GANCHO: a primeira frase tem no máximo 8 palavras (antes eram 12) e já diz a coisa mais absurda que o bicho faz. O 1º quadro mostra o bicho fazendo isso. <!--ajuste nv-gancho-1 2026-12-21 46.83-->
@@ -73,6 +82,10 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - RODÍZIO FIXO (depois da pausa): olhe a categoria do ÚLTIMO vídeo no HISTORICO.md e faça a próxima desta ordem: TERRA (vulcão, raio, caverna, deserto, fenômeno) → ANIMAL → CORPO HUMANO → OCEANO → ANIMAL → ESPAÇO (perigo/absurdo) → volta pra TERRA.
 
 ## SUGESTÕES DE VÍDEO
+- [ ] (RETENÇÃO 26/12) golfinhos que pescam junto com pescadores em Laguna (SC). Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
+- [ ] (RETENÇÃO 26/12) ratos-gigantes africanos treinados para achar minas. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
+- [ ] (RETENÇÃO 26/12) o peixe rêmora usado por pescadores para pegar tartarugas. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
+- [ ] (RETENÇÃO 26/12) abelhas treinadas para farejar explosivos. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) píton com 122 ovos. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) cães farejadores de píton. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o bisão que fere mais gente que o urso. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
