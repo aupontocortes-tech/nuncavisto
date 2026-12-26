@@ -1,13 +1,321 @@
 {
- "quando": "2026-12-08T21:11:51.386098Z",
+ "quando": "2026-12-26T18:59:41.715197Z",
  "canal": "Nunca Visto",
  "stats": {
-  "viewCount": "143279",
-  "subscriberCount": "175",
+  "viewCount": "173675",
+  "subscriberCount": "208",
   "hiddenSubscriberCount": false,
-  "videoCount": "154"
+  "videoCount": "181"
  },
  "videos": [
+  {
+   "id": "p3ZQ5lXm5PA",
+   "titulo": "Essa cobra é caçada com ratos jogados de helicóptero #Shorts",
+   "publicado": "2026-12-25T21:29:03Z",
+   "duracao": "PT30S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1030,
+   "likeCount": 15,
+   "commentCount": 0
+  },
+  {
+   "id": "syE9et_USkY",
+   "titulo": "Esse peixe pula na cara das pessoas, e trocaram o nome dele #Shorts",
+   "publicado": "2026-12-24T21:25:49Z",
+   "duracao": "PT29S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1078,
+   "likeCount": 12,
+   "commentCount": 0
+  },
+  {
+   "id": "_k8Onex_ovk",
+   "titulo": "Esse morcego vomita sangue pra salvar a amiga #Shorts",
+   "publicado": "2026-12-23T21:34:48Z",
+   "duracao": "PT28S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1016,
+   "likeCount": 9,
+   "commentCount": 0
+  },
+  {
+   "id": "2CD16WOM2d4",
+   "titulo": "O que há no olho do furacão Melissa? #Shorts",
+   "publicado": "2026-12-23T10:49:11Z",
+   "duracao": "PT39S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1052,
+   "likeCount": 19,
+   "commentCount": 0
+  },
+  {
+   "id": "dYZfDRLOJyo",
+   "titulo": "Esse peixe anda na grama e pode se afogar #Shorts",
+   "publicado": "2026-12-22T21:28:22Z",
+   "duracao": "PT29S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1047,
+   "likeCount": 5,
+   "commentCount": 0
+  },
+  {
+   "id": "hIuUgv76x18",
+   "titulo": "Estão jogando milhões de moscas de avião, e é de propósito #Shorts",
+   "publicado": "2026-12-22T14:11:52Z",
+   "duracao": "PT29S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1092,
+   "likeCount": 12,
+   "commentCount": 0
+  },
+  {
+   "id": "KfaT_lKB5Dg",
+   "titulo": "Esse peixe faz cocô de areia, e virou praia #Shorts",
+   "publicado": "2026-12-21T21:30:15Z",
+   "duracao": "PT34S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1019,
+   "likeCount": 7,
+   "commentCount": 0
+  },
+  {
+   "id": "YoCqcICURxs",
+   "titulo": "Esse bicho dorme de cabeça pra baixo, afundando no mar #Shorts",
+   "publicado": "2026-12-21T11:46:39Z",
+   "duracao": "PT35S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1061,
+   "likeCount": 21,
+   "commentCount": 0
+  },
+  {
+   "id": "KZekop870ig",
+   "titulo": "Esse bicho tem sangue azul, e ele protege sua vacina #Shorts",
+   "publicado": "2026-12-20T21:48:23Z",
+   "duracao": "PT30S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1046,
+   "likeCount": 17,
+   "commentCount": 0
+  },
+  {
+   "id": "cxyBt_4VaY8",
+   "titulo": "O estômago do urubu frita bactérias #urubu #curiosidades #animais",
+   "publicado": "2026-12-20T14:44:46Z",
+   "duracao": "PT56S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 907,
+   "likeCount": 10,
+   "commentCount": 1
+  },
+  {
+   "id": "ie5eSO6gac8",
+   "titulo": "Esse bicho corre de um predador extinto há 12 mil anos #Shorts",
+   "publicado": "2026-12-19T21:36:11Z",
+   "duracao": "PT31S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1148,
+   "likeCount": 20,
+   "commentCount": 0
+  },
+  {
+   "id": "Pvk7clYsh1M",
+   "titulo": "O urubu mais comum do Brasil não sente cheiro #urubu #curiosidades #animais",
+   "publicado": "2026-12-19T16:18:09Z",
+   "duracao": "PT52S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1092,
+   "likeCount": 21,
+   "commentCount": 0
+  },
+  {
+   "id": "soiHvO6t4I4",
+   "titulo": "Quem esculpiu essas torres de pedra foi o gelo #Shorts",
+   "publicado": "2026-12-18T21:40:25Z",
+   "duracao": "PT37S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1050,
+   "likeCount": 18,
+   "commentCount": 0
+  },
+  {
+   "id": "lA1_57ZRboY",
+   "titulo": "Como o urubu voa horas sem bater asa #urubu #curiosidades #animais",
+   "publicado": "2026-12-18T11:09:30Z",
+   "duracao": "PT1M1S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1140,
+   "likeCount": 37,
+   "commentCount": 0
+  },
+  {
+   "id": "m9BE4Ggo8Mo",
+   "titulo": "Urubu: sumiu na Índia, morreu meio milhão #urubu #curiosidades #animais",
+   "publicado": "2026-12-17T20:41:59Z",
+   "duracao": "PT1M1S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1021,
+   "likeCount": 14,
+   "commentCount": 0
+  },
+  {
+   "id": "kVofk-imOIU",
+   "titulo": "Essa estrada fica sob 24 metros de neve todo inverno #Shorts",
+   "publicado": "2026-12-17T12:05:14Z",
+   "duracao": "PT38S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 743,
+   "likeCount": 3,
+   "commentCount": 0
+  },
+  {
+   "id": "Kc0E_IIEl2Q",
+   "titulo": "Pra achar essa cobra, usaram outra cobra como espiã #Shorts",
+   "publicado": "2026-12-16T21:35:47Z",
+   "duracao": "PT34S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 3820,
+   "likeCount": 34,
+   "commentCount": 0
+  },
+  {
+   "id": "hyxsfpZfwf0",
+   "titulo": "Esse bicho tem as tripas dentro das pernas #Shorts",
+   "publicado": "2026-12-15T21:29:03Z",
+   "duracao": "PT33S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1020,
+   "likeCount": 14,
+   "commentCount": 0
+  },
+  {
+   "id": "_C975hgTn9A",
+   "titulo": "No deserto, a enchente pode chegar com o céu azul #Shorts",
+   "publicado": "2026-12-14T21:30:31Z",
+   "duracao": "PT35S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 5,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "id": "Z7GfXV7pPRs",
+   "titulo": "Suas orelhas se mexem sozinhas, e você nem percebe #Shorts",
+   "publicado": "2026-12-13T21:30:09Z",
+   "duracao": "PT40S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1031,
+   "likeCount": 15,
+   "commentCount": 0
+  },
+  {
+   "id": "aiIETnn4Lt0",
+   "titulo": "Um terremoto a 2.400 km fez ondas nesse buraco no deserto #Shorts",
+   "publicado": "2026-12-13T19:20:05Z",
+   "duracao": "PT43S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1060,
+   "likeCount": 17,
+   "commentCount": 1
+  },
+  {
+   "id": "Q3NfCRHXUwU",
+   "titulo": "Ele come cacto com espinho e tudo, e não é porco #Shorts",
+   "publicado": "2026-12-12T21:36:29Z",
+   "duracao": "PT33S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1162,
+   "likeCount": 16,
+   "commentCount": 0
+  },
+  {
+   "id": "3PcYs6QWHCg",
+   "titulo": "Apertaram a mão do bebê, e ele abriu a boca #Shorts",
+   "publicado": "2026-12-11T21:48:06Z",
+   "duracao": "PT36S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1158,
+   "likeCount": 17,
+   "commentCount": 0
+  },
+  {
+   "id": "cuH-vmOQw8Y",
+   "titulo": "Uma pedra explodiu na Lua, e a NASA filmou #Shorts",
+   "publicado": "2026-12-10T21:43:12Z",
+   "duracao": "PT40S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 773,
+   "likeCount": 15,
+   "commentCount": 0
+  },
+  {
+   "id": "guCln6B9t3I",
+   "titulo": "O porco-espinho não atira espinhos, e é pior #Shorts",
+   "publicado": "2026-12-10T16:04:43Z",
+   "duracao": "PT37S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1005,
+   "likeCount": 7,
+   "commentCount": 0
+  },
+  {
+   "id": "Y1h3rwLsPAI",
+   "titulo": "Esse chão explodiu do nada, com turistas por perto #Shorts",
+   "publicado": "2026-12-09T21:26:08Z",
+   "duracao": "PT40S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 913,
+   "likeCount": 10,
+   "commentCount": 0
+  },
+  {
+   "id": "CtWprjG9bow",
+   "titulo": "O urso passa meses sem fazer xixi nem cocô #Shorts",
+   "publicado": "2026-12-09T10:38:39Z",
+   "duracao": "PT34S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1064,
+   "likeCount": 50,
+   "commentCount": 0
+  },
+  {
+   "id": "gQ1HaIfqW7k",
+   "titulo": "Suas cordas vocais batem mais de 100 vezes por segundo #Shorts",
+   "publicado": "2026-12-08T21:27:46Z",
+   "duracao": "PT36S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1003,
+   "likeCount": 4,
+   "commentCount": 0
+  },
   {
    "id": "2XZIiRwlFeo",
    "titulo": "Cortaram essa árvore e só depois viram que tinha 4.900 anos #Shorts",
@@ -15,7 +323,7 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 960,
+   "viewCount": 1110,
    "likeCount": 24,
    "commentCount": 0
   },
@@ -26,7 +334,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1041,
+   "viewCount": 1051,
    "likeCount": 13,
    "commentCount": 0
   },
@@ -37,7 +345,7 @@
    "duracao": "PT42S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1023,
+   "viewCount": 1026,
    "likeCount": 23,
    "commentCount": 0
   },
@@ -48,7 +356,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 999,
+   "viewCount": 1006,
    "likeCount": 18,
    "commentCount": 0
   },
@@ -59,7 +367,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 328,
+   "viewCount": 336,
    "likeCount": 7,
    "commentCount": 0
   },
@@ -70,7 +378,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 239,
+   "viewCount": 241,
    "likeCount": 6,
    "commentCount": 0
   },
@@ -81,7 +389,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 973,
+   "viewCount": 995,
    "likeCount": 28,
    "commentCount": 0
   },
@@ -103,7 +411,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1034,
+   "viewCount": 1044,
    "likeCount": 32,
    "commentCount": 1
   },
@@ -114,7 +422,7 @@
    "duracao": "PT42S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 169,
+   "viewCount": 178,
    "likeCount": 2,
    "commentCount": 0
   },
@@ -136,8 +444,8 @@
    "duracao": "PT39S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1034,
-   "likeCount": 8,
+   "viewCount": 1040,
+   "likeCount": 9,
    "commentCount": 0
   },
   {
@@ -147,7 +455,7 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 302,
+   "viewCount": 305,
    "likeCount": 12,
    "commentCount": 0
   },
@@ -156,7 +464,7 @@
    "titulo": "Criaram esses filhotes vestidos de ave, e deu certo #Shorts",
    "publicado": "2026-12-02T11:08:06Z",
    "duracao": "PT40S",
-   "status": "public",
+   "status": "private",
    "publishAt": "",
    "viewCount": 1040,
    "likeCount": 32,
@@ -180,7 +488,7 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1045,
+   "viewCount": 1047,
    "likeCount": 36,
    "commentCount": 0
   },
@@ -191,7 +499,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 923,
+   "viewCount": 928,
    "likeCount": 12,
    "commentCount": 0
   },
@@ -202,7 +510,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 898,
+   "viewCount": 902,
    "likeCount": 10,
    "commentCount": 0
   },
@@ -235,7 +543,7 @@
    "duracao": "PT39S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1115,
+   "viewCount": 1118,
    "likeCount": 46,
    "commentCount": 0
   },
@@ -246,7 +554,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1282,
+   "viewCount": 1313,
    "likeCount": 21,
    "commentCount": 0
   },
@@ -268,7 +576,7 @@
    "duracao": "PT12M36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 59,
+   "viewCount": 89,
    "likeCount": 2,
    "commentCount": 0
   },
@@ -279,7 +587,7 @@
    "duracao": "PT32S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1025,
+   "viewCount": 1037,
    "likeCount": 16,
    "commentCount": 0
   },
@@ -301,8 +609,8 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1135,
-   "likeCount": 23,
+   "viewCount": 1154,
+   "likeCount": 24,
    "commentCount": 0
   },
   {
@@ -312,7 +620,7 @@
    "duracao": "PT45S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 985,
+   "viewCount": 986,
    "likeCount": 31,
    "commentCount": 0
   },
@@ -323,7 +631,7 @@
    "duracao": "PT16M4S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 72,
+   "viewCount": 76,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -334,7 +642,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1012,
+   "viewCount": 1020,
    "likeCount": 24,
    "commentCount": 1
   },
@@ -345,8 +653,8 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1186,
-   "likeCount": 21,
+   "viewCount": 1349,
+   "likeCount": 22,
    "commentCount": 0
   },
   {
@@ -356,7 +664,7 @@
    "duracao": "PT6M23S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 415,
+   "viewCount": 416,
    "likeCount": 3,
    "commentCount": 0
   },
@@ -367,7 +675,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1052,
+   "viewCount": 1087,
    "likeCount": 31,
    "commentCount": 0
   },
@@ -378,7 +686,7 @@
    "duracao": "PT34S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 955,
+   "viewCount": 956,
    "likeCount": 24,
    "commentCount": 0
   },
@@ -422,7 +730,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1087,
+   "viewCount": 1093,
    "likeCount": 22,
    "commentCount": 0
   },
@@ -433,7 +741,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1098,
+   "viewCount": 1101,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -455,7 +763,7 @@
    "duracao": "PT34S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1247,
+   "viewCount": 1249,
    "likeCount": 29,
    "commentCount": 0
   },
@@ -488,7 +796,7 @@
    "duracao": "PT41S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1023,
+   "viewCount": 1025,
    "likeCount": 26,
    "commentCount": 1
   },
@@ -499,7 +807,7 @@
    "duracao": "PT45S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1049,
+   "viewCount": 1052,
    "likeCount": 28,
    "commentCount": 0
   },
@@ -532,7 +840,7 @@
    "duracao": "PT49S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1040,
+   "viewCount": 1042,
    "likeCount": 40,
    "commentCount": 0
   },
@@ -543,7 +851,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1107,
+   "viewCount": 1110,
    "likeCount": 14,
    "commentCount": 0
   },
@@ -554,7 +862,7 @@
    "duracao": "PT47S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 997,
+   "viewCount": 999,
    "likeCount": 26,
    "commentCount": 0
   },
@@ -565,7 +873,7 @@
    "duracao": "PT32S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1019,
+   "viewCount": 1021,
    "likeCount": 14,
    "commentCount": 0
   },
@@ -587,7 +895,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1131,
+   "viewCount": 1134,
    "likeCount": 38,
    "commentCount": 0
   },
@@ -609,7 +917,7 @@
    "duracao": "PT41S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1030,
+   "viewCount": 1031,
    "likeCount": 34,
    "commentCount": 0
   },
@@ -620,7 +928,7 @@
    "duracao": "PT41S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1208,
+   "viewCount": 1209,
    "likeCount": 21,
    "commentCount": 0
   },
@@ -665,7 +973,7 @@
    "status": "public",
    "publishAt": "",
    "viewCount": 1005,
-   "likeCount": 12,
+   "likeCount": 11,
    "commentCount": 0
   },
   {
@@ -675,7 +983,7 @@
    "duracao": "PT30S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1100,
+   "viewCount": 1103,
    "likeCount": 9,
    "commentCount": 0
   },
@@ -686,7 +994,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1033,
+   "viewCount": 1035,
    "likeCount": 17,
    "commentCount": 0
   },
@@ -708,7 +1016,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1168,
+   "viewCount": 1183,
    "likeCount": 18,
    "commentCount": 0
   },
@@ -741,7 +1049,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 78,
+   "viewCount": 79,
    "likeCount": 3,
    "commentCount": 0
   },
@@ -752,7 +1060,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 108,
+   "viewCount": 111,
    "likeCount": 3,
    "commentCount": 0
   },
@@ -763,7 +1071,7 @@
    "duracao": "PT1M14S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 980,
+   "viewCount": 983,
    "likeCount": 48,
    "commentCount": 0
   },
@@ -774,7 +1082,7 @@
    "duracao": "PT1M33S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1143,
+   "viewCount": 1147,
    "likeCount": 30,
    "commentCount": 0
   },
@@ -785,8 +1093,8 @@
    "duracao": "PT1M24S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1132,
-   "likeCount": 24,
+   "viewCount": 1135,
+   "likeCount": 25,
    "commentCount": 0
   },
   {
@@ -796,8 +1104,8 @@
    "duracao": "PT1M38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 967,
-   "likeCount": 41,
+   "viewCount": 968,
+   "likeCount": 40,
    "commentCount": 2
   },
   {
@@ -818,7 +1126,7 @@
    "duracao": "PT33S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 127,
+   "viewCount": 128,
    "likeCount": 5,
    "commentCount": 0
   },
@@ -851,8 +1159,8 @@
    "duracao": "PT33S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 224,
-   "likeCount": 9,
+   "viewCount": 232,
+   "likeCount": 8,
    "commentCount": 0
   },
   {
@@ -862,7 +1170,7 @@
    "duracao": "PT39S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 970,
+   "viewCount": 971,
    "likeCount": 14,
    "commentCount": 0
   },
@@ -873,7 +1181,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1029,
+   "viewCount": 1034,
    "likeCount": 13,
    "commentCount": 0
   },
@@ -917,7 +1225,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 967,
+   "viewCount": 971,
    "likeCount": 22,
    "commentCount": 0
   },
@@ -928,7 +1236,7 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1083,
+   "viewCount": 1084,
    "likeCount": 22,
    "commentCount": 0
   },
@@ -961,7 +1269,7 @@
    "duracao": "PT29S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 709,
+   "viewCount": 710,
    "likeCount": 15,
    "commentCount": 0
   },
@@ -983,7 +1291,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 398,
+   "viewCount": 417,
    "likeCount": 5,
    "commentCount": 0
   },
@@ -994,7 +1302,7 @@
    "duracao": "PT32S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 741,
+   "viewCount": 743,
    "likeCount": 23,
    "commentCount": 0
   },
@@ -1027,7 +1335,7 @@
    "duracao": "PT29S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1028,
+   "viewCount": 1032,
    "likeCount": 15,
    "commentCount": 0
   },
@@ -1071,7 +1379,7 @@
    "duracao": "PT29S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1036,
+   "viewCount": 1038,
    "likeCount": 22,
    "commentCount": 0
   },
@@ -1082,7 +1390,7 @@
    "duracao": "PT34S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1131,
+   "viewCount": 1132,
    "likeCount": 59,
    "commentCount": 0
   },
@@ -1093,7 +1401,7 @@
    "duracao": "PT30S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1036,
+   "viewCount": 1037,
    "likeCount": 35,
    "commentCount": 0
   },
@@ -1115,7 +1423,7 @@
    "duracao": "PT7M12S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 309,
+   "viewCount": 311,
    "likeCount": 7,
    "commentCount": 0
   },
@@ -1126,7 +1434,7 @@
    "duracao": "PT30S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1080,
+   "viewCount": 1083,
    "likeCount": 33,
    "commentCount": 0
   },
@@ -1148,8 +1456,8 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1198,
-   "likeCount": 44,
+   "viewCount": 1208,
+   "likeCount": 45,
    "commentCount": 1
   },
   {
@@ -1170,7 +1478,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1047,
+   "viewCount": 1048,
    "likeCount": 40,
    "commentCount": 0
   },
@@ -1181,7 +1489,7 @@
    "duracao": "PT29S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1060,
+   "viewCount": 1069,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -1203,7 +1511,7 @@
    "duracao": "PT29S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1020,
+   "viewCount": 1022,
    "likeCount": 25,
    "commentCount": 0
   },
@@ -1214,7 +1522,7 @@
    "duracao": "PT32S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1053,
+   "viewCount": 1062,
    "likeCount": 30,
    "commentCount": 0
   },
@@ -1236,7 +1544,7 @@
    "duracao": "PT34S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1023,
+   "viewCount": 1024,
    "likeCount": 38,
    "commentCount": 0
   },
@@ -1247,7 +1555,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1032,
+   "viewCount": 1033,
    "likeCount": 14,
    "commentCount": 0
   },
@@ -1258,7 +1566,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1067,
+   "viewCount": 1073,
    "likeCount": 24,
    "commentCount": 0
   },
@@ -1269,7 +1577,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 484,
+   "viewCount": 488,
    "likeCount": 15,
    "commentCount": 0
   },
@@ -1280,7 +1588,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1017,
+   "viewCount": 1020,
    "likeCount": 25,
    "commentCount": 0
   },
@@ -1291,7 +1599,7 @@
    "duracao": "PT30S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1022,
+   "viewCount": 1023,
    "likeCount": 26,
    "commentCount": 0
   },
@@ -1313,7 +1621,7 @@
    "duracao": "PT32S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1065,
+   "viewCount": 1070,
    "likeCount": 33,
    "commentCount": 0
   },
@@ -1324,7 +1632,7 @@
    "duracao": "PT20S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1040,
+   "viewCount": 1043,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -1335,7 +1643,7 @@
    "duracao": "PT22S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1016,
+   "viewCount": 1021,
    "likeCount": 26,
    "commentCount": 0
   },
@@ -1368,7 +1676,7 @@
    "duracao": "PT19S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1039,
+   "viewCount": 1047,
    "likeCount": 25,
    "commentCount": 0
   },
@@ -1379,7 +1687,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1069,
+   "viewCount": 1072,
    "likeCount": 30,
    "commentCount": 1
   },
@@ -1390,7 +1698,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1090,
+   "viewCount": 1092,
    "likeCount": 32,
    "commentCount": 2
   },
@@ -1401,7 +1709,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1026,
+   "viewCount": 1028,
    "likeCount": 20,
    "commentCount": 0
   },
@@ -1412,7 +1720,7 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1023,
+   "viewCount": 1024,
    "likeCount": 33,
    "commentCount": 0
   },
@@ -1423,7 +1731,7 @@
    "duracao": "PT44S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1025,
+   "viewCount": 1039,
    "likeCount": 40,
    "commentCount": 0
   },
@@ -1434,7 +1742,7 @@
    "duracao": "PT34S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1301,
+   "viewCount": 1303,
    "likeCount": 27,
    "commentCount": 0
   },
@@ -1478,8 +1786,8 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1219,
-   "likeCount": 24,
+   "viewCount": 1231,
+   "likeCount": 25,
    "commentCount": 0
   },
   {
@@ -1489,7 +1797,7 @@
    "duracao": "PT33S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1004,
+   "viewCount": 1005,
    "likeCount": 24,
    "commentCount": 0
   },
@@ -1533,7 +1841,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1248,
+   "viewCount": 1250,
    "likeCount": 19,
    "commentCount": 1
   },
@@ -1544,7 +1852,7 @@
    "duracao": "PT32S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1359,
+   "viewCount": 1360,
    "likeCount": 25,
    "commentCount": 0
   },
@@ -1555,8 +1863,8 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1230,
-   "likeCount": 45,
+   "viewCount": 1233,
+   "likeCount": 46,
    "commentCount": 0
   },
   {
@@ -1566,7 +1874,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1513,
+   "viewCount": 1518,
    "likeCount": 45,
    "commentCount": 2
   },
@@ -1578,7 +1886,7 @@
    "status": "public",
    "publishAt": "",
    "viewCount": 1233,
-   "likeCount": 48,
+   "likeCount": 47,
    "commentCount": 0
   },
   {
@@ -1588,7 +1896,7 @@
    "duracao": "PT39S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 716,
+   "viewCount": 726,
    "likeCount": 7,
    "commentCount": 0
   },
@@ -1621,7 +1929,7 @@
    "duracao": "PT35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1237,
+   "viewCount": 1240,
    "likeCount": 21,
    "commentCount": 0
   },
@@ -1632,7 +1940,7 @@
    "duracao": "PT37S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1278,
+   "viewCount": 1279,
    "likeCount": 39,
    "commentCount": 0
   },
@@ -1643,7 +1951,7 @@
    "duracao": "PT39S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1215,
+   "viewCount": 1219,
    "likeCount": 29,
    "commentCount": 0
   },
@@ -1654,7 +1962,7 @@
    "duracao": "PT34S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1238,
+   "viewCount": 1244,
    "likeCount": 33,
    "commentCount": 2
   },
@@ -1676,7 +1984,7 @@
    "duracao": "PT36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1245,
+   "viewCount": 1251,
    "likeCount": 39,
    "commentCount": 0
   },
@@ -1687,7 +1995,7 @@
    "duracao": "PT31S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1282,
+   "viewCount": 1283,
    "likeCount": 32,
    "commentCount": 0
   },
@@ -1698,10 +2006,522 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1275,
+   "viewCount": 1276,
    "likeCount": 47,
    "commentCount": 1
   }
  ],
- "analytics_erro": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-08&metrics=views%2CestimatedMinutesWatched%2CaverageViewDuration%2CaverageViewPercentage%2CsubscribersGained%2Clikes&dimensions=video&sort=-views&maxResults=50"
+ "analytics": {
+  "colunas": [
+   "video",
+   "views",
+   "estimatedMinutesWatched",
+   "averageViewDuration",
+   "averageViewPercentage",
+   "subscribersGained",
+   "likes"
+  ],
+  "linhas": [
+   [
+    "Kc0E_IIEl2Q",
+    3820,
+    894,
+    24,
+    72.59,
+    2,
+    34
+   ],
+   [
+    "b9rASXQInYw",
+    1446,
+    194,
+    18,
+    63.6,
+    3,
+    26
+   ],
+   [
+    "lURSU2hu1uI",
+    1347,
+    249,
+    21,
+    69.06,
+    4,
+    22
+   ],
+   [
+    "sRNybRFVfgM",
+    1312,
+    253,
+    21,
+    58.47,
+    0,
+    21
+   ],
+   [
+    "ydpktfTB6Ao",
+    1249,
+    240,
+    18,
+    55.43,
+    4,
+    29
+   ],
+   [
+    "hVV83SYheXE",
+    1209,
+    319,
+    25,
+    61.67,
+    0,
+    21
+   ],
+   [
+    "EQLKjOCiJqU",
+    1182,
+    242,
+    23,
+    64.22,
+    0,
+    18
+   ],
+   [
+    "Q3NfCRHXUwU",
+    1162,
+    241,
+    21,
+    65.22,
+    1,
+    16
+   ],
+   [
+    "3PcYs6QWHCg",
+    1157,
+    212,
+    18,
+    52.04,
+    0,
+    17
+   ],
+   [
+    "ie5eSO6gac8",
+    1148,
+    199,
+    18,
+    59.19,
+    2,
+    20
+   ],
+   [
+    "9nDoPCDot5Y",
+    1146,
+    543,
+    51,
+    55.63,
+    6,
+    30
+   ],
+   [
+    "IX9cJlTFsGk",
+    1146,
+    198,
+    22,
+    58.21999999999999,
+    3,
+    23
+   ],
+   [
+    "yWVpMgwt58A",
+    1136,
+    367,
+    37,
+    49.88,
+    5,
+    41
+   ],
+   [
+    "s7Wkfza0chE",
+    1135,
+    525,
+    40,
+    48.46,
+    3,
+    25
+   ],
+   [
+    "s3r1v8ENIuk",
+    1134,
+    202,
+    18,
+    50.56,
+    2,
+    38
+   ],
+   [
+    "lA1_57ZRboY",
+    1124,
+    297,
+    28,
+    46.05,
+    2,
+    36
+   ],
+   [
+    "de6ZD9Lue_Q",
+    1118,
+    260,
+    26,
+    67.07,
+    1,
+    46
+   ],
+   [
+    "2XZIiRwlFeo",
+    1110,
+    208,
+    20,
+    52.26,
+    0,
+    24
+   ],
+   [
+    "dr7IirOiUog",
+    1110,
+    210,
+    17,
+    46.63,
+    2,
+    14
+   ],
+   [
+    "KdokSMiVU1s",
+    1103,
+    208,
+    21,
+    70.44,
+    1,
+    9
+   ],
+   [
+    "nG-Cd87pyqI",
+    1099,
+    198,
+    19,
+    56.87,
+    2,
+    17
+   ],
+   [
+    "x20slJlJQEk",
+    1093,
+    201,
+    19,
+    54.40999999999999,
+    3,
+    22
+   ],
+   [
+    "Pvk7clYsh1M",
+    1091,
+    264,
+    24,
+    47.82,
+    1,
+    21
+   ],
+   [
+    "MDlFaNfMnn8",
+    1089,
+    272,
+    25,
+    65.04,
+    2,
+    29
+   ],
+   [
+    "0WfxMTwbdG4",
+    1084,
+    112,
+    10,
+    26.950000000000003,
+    3,
+    22
+   ],
+   [
+    "hIuUgv76x18",
+    1077,
+    173,
+    17,
+    60.95,
+    3,
+    12
+   ],
+   [
+    "rkKhuRFQMWk",
+    1076,
+    215,
+    22,
+    57.91,
+    3,
+    31
+   ],
+   [
+    "CtWprjG9bow",
+    1064,
+    236,
+    21,
+    62.580000000000005,
+    5,
+    50
+   ],
+   [
+    "aiIETnn4Lt0",
+    1060,
+    238,
+    22,
+    52.410000000000004,
+    3,
+    17
+   ],
+   [
+    "YoCqcICURxs",
+    1058,
+    229,
+    23,
+    68.07,
+    1,
+    21
+   ],
+   [
+    "uzrxbL5l38Q",
+    1054,
+    194,
+    21,
+    59.599999999999994,
+    2,
+    31
+   ],
+   [
+    "UUYR7pS8WMY",
+    1052,
+    239,
+    23,
+    52.05,
+    6,
+    28
+   ],
+   [
+    "n_Wnozl0WPs",
+    1051,
+    244,
+    25,
+    67.88,
+    1,
+    13
+   ],
+   [
+    "soiHvO6t4I4",
+    1048,
+    131,
+    14,
+    40.21,
+    2,
+    18
+   ],
+   [
+    "Mr6tHx2i9b8",
+    1047,
+    273,
+    30,
+    77.15,
+    1,
+    36
+   ],
+   [
+    "O50mk1Art0w",
+    1047,
+    172,
+    22,
+    56.37,
+    2,
+    22
+   ],
+   [
+    "KZekop870ig",
+    1046,
+    214,
+    21,
+    71.63,
+    2,
+    17
+   ],
+   [
+    "dYZfDRLOJyo",
+    1046,
+    152,
+    15,
+    54.03,
+    3,
+    5
+   ],
+   [
+    "Stic1zKzVxw",
+    1044,
+    219,
+    29,
+    84.56,
+    0,
+    32
+   ],
+   [
+    "5joprLqqA_8",
+    1040,
+    165,
+    21,
+    53.39,
+    4,
+    32
+   ],
+   [
+    "k4zHOhCeS-I",
+    1040,
+    213,
+    25,
+    52.94,
+    2,
+    40
+   ],
+   [
+    "AvD-eoSHr-o",
+    1037,
+    230,
+    19,
+    50.86999999999999,
+    1,
+    9
+   ],
+   [
+    "x9vOd2LOHc0",
+    1037,
+    150,
+    15,
+    49.95,
+    1,
+    16
+   ],
+   [
+    "PIZzkNW3WWs",
+    1036,
+    106,
+    17,
+    44.03,
+    1,
+    16
+   ],
+   [
+    "u62PFdpZgwo",
+    1035,
+    151,
+    17,
+    48.3,
+    0,
+    17
+   ],
+   [
+    "pmagiGzUxAk",
+    1033,
+    88,
+    15,
+    42.36,
+    1,
+    13
+   ],
+   [
+    "1NjITHdF8Lw",
+    1032,
+    196,
+    21,
+    62.27,
+    0,
+    17
+   ],
+   [
+    "0T86sQoc7FU",
+    1031,
+    293,
+    34,
+    84,
+    5,
+    34
+   ],
+   [
+    "jq4mfs0G-dY",
+    1030,
+    101,
+    16,
+    57.38999999999999,
+    0,
+    12
+   ],
+   [
+    "P-ykwT13tas",
+    1029,
+    107,
+    18,
+    57.379999999999995,
+    1,
+    7
+   ]
+  ]
+ },
+ "trafego": [
+  [
+   "SHORTS",
+   99426
+  ],
+  [
+   "YT_SEARCH",
+   4742
+  ],
+  [
+   "RELATED_VIDEO",
+   886
+  ],
+  [
+   "SUBSCRIBER",
+   776
+  ],
+  [
+   "YT_CHANNEL",
+   633
+  ],
+  [
+   "YT_OTHER_PAGE",
+   298
+  ],
+  [
+   "HASHTAGS",
+   290
+  ],
+  [
+   "EXT_URL",
+   37
+  ],
+  [
+   "NOTIFICATION",
+   19
+  ],
+  [
+   "NO_LINK_OTHER",
+   9
+  ],
+  [
+   "SOUND_PAGE",
+   7
+  ],
+  [
+   "PLAYLIST",
+   4
+  ]
+ ]
 }
