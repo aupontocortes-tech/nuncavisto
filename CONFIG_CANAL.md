@@ -82,7 +82,7 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - RODÍZIO FIXO (depois da pausa): olhe a categoria do ÚLTIMO vídeo no HISTORICO.md e faça a próxima desta ordem: TERRA (vulcão, raio, caverna, deserto, fenômeno) → ANIMAL → CORPO HUMANO → OCEANO → ANIMAL → ESPAÇO (perigo/absurdo) → volta pra TERRA.
 
 ## SUGESTÕES DE VÍDEO
-- [ ] (RETENÇÃO 26/12) golfinhos que pescam junto com pescadores em Laguna (SC). Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
+- [x] (RETENÇÃO 26/12) golfinhos que pescam junto com pescadores em Laguna (SC). Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [x] (RETENÇÃO 26/12) ratos-gigantes africanos treinados para achar minas. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [ ] (RETENÇÃO 26/12) o peixe rêmora usado por pescadores para pegar tartarugas. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [ ] (RETENÇÃO 26/12) abelhas treinadas para farejar explosivos. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
@@ -237,6 +237,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - carpa-prateada (silver carp) que pula até 3 m com barulho de motor e já quebrou ossos; veio da Ásia nos anos 1970 e escapou de criações; Illinois rebatizou de copi em 2022 para as pessoas comerem; até 20-50 milhões de libras/ano no rio Illinois (NPS, USGS NAS, ICRCC, PBS; vídeos USGS PD; ANIMAIS, formato NOVO 20/12, 28,1 s, 2026-12-24)
 - cobra-arbórea-marrom (brown treesnake) de Guam caçada com ratos mortos com paracetamol (80 mg) jogados de helicóptero; chegou em navios de carga após a 2ª Guerra; 9 de 12 aves nativas da floresta sumiram; 46.200 iscas em 5 anos; cães farejadores nos aviões (USDA APHIS, USGS, NatGeo, DVIDS; vídeo 36th Wing + fotos Joint Region Marianas PD; ANIMAIS, formato NOVO 20/12, 29,2 s, 2026-12-25)
 - rato-gigante-africano que fareja minas (Cricetomys, APOPO): ~9 meses de treino, sente o explosivo e ignora sucata, leve demais para disparar a mina; Ronin achou 109 minas no Camboja (Guinness 2025, NatGeo, Smithsonian; vídeo Kean et al. 2025 CC BY 4.0, treino com amostras de solo na Tanzânia; ANIMAIS, formato NOVO 20/12, 27,7 s, 2026-12-26)
+- botos de Laguna (SC) que pescam com pescadores: cercam as tainhas e avisam com mergulho ou batida de cabeça/cauda a hora da tarrafa; >100 anos; quase 4x mais peixe em sincronia; sobrevivência ~13% maior (Cantor 2023 PNAS, Max Planck, FAPESP; vídeo de drone Brandl et al. 2025 CC BY 4.0 + closes ilustrativos NOAA; ANIMAIS, formato NOVO 20/12, 28,2 s, 2026-12-27)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
