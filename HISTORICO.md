@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-28 | A rêmora: o peixe usado como anzol pra pegar tartaruga
 - 2026-12-27 | O boto que avisa o pescador a hora de jogar a rede
 - 2026-12-26 | O rato gigante que fareja bombas e não explode
 - 2026-12-25 | Essa cobra é caçada com ratos jogados de helicóptero
