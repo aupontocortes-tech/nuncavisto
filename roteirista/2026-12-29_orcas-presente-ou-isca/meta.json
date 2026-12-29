@@ -2,7 +2,8 @@
  "titulo": "A orca te deu comida. É isca?",
  "formato": "longo",
  "versao": 1,
- "estado": "novo",
+ "estado": "recebido",
  "enviadoEm": "2026-12-29T10:55:48-03:00",
- "producao": ""
+ "producao": "",
+ "recebidoEm": "2026-12-29T11:01:14-03:00"
 }
