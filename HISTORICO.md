@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2026-12-29 | Se a orca te der comida, não pegue (vídeo longo https://youtu.be/saSmw-ljagk)
 - 2026-12-28 | A rêmora: o peixe usado como anzol pra pegar tartaruga
 - 2026-12-27 | O boto que avisa o pescador a hora de jogar a rede
 - 2026-12-26 | O rato gigante que fareja bombas e não explode
