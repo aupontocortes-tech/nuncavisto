@@ -184,7 +184,7 @@ Tempos estimados: encaixar cada troca na frase depois que a voz estiver pronta. 
 | 53 | 2:58 a 3:01 | E falta a peça principal: o bote. | ANIM | Lista da armadilha: comida (ok), espera (ok), bote (espaço vazio piscando). | CADÊ O BOTE? | nota suspensa |
 | 54 | 3:01 a 3:07 | Na maioria dos encontros com gente, ela só pegou a comida de volta e seguiu a vida. | BONECO | A orca recolhe o peixe e vai embora tranquila. | - | a trilha alivia |
 | 55 | 3:07 a 3:11 | E pensa em quem já estava na água. | REAL P | Mergulhador de costas, luz vindo de cima. | - | respiração |
-| 56 | 3:11 a 3:17 | A isca serve pra trazer a presa pra perto. Só que aquelas pessoas já estavam perto. | ANIM | Régua entre a presa e o caçador encolhendo; no mergulhador, ela já está no zero. | JÁ ESTAVAM PERTO | - |
+| 56 | 3:11 a 3:17 | A isca serve pra trazer a presa pra perto. Essas pessoas já estavam ao alcance dela. | ANIM | Régua entre a presa e o caçador encolhendo; no mergulhador, ela já está no zero. | JÁ ESTAVAM PERTO | - |
 | 57 | 3:17 a 3:25 | Tem mais. Até hoje, não existe nenhuma morte confirmada de uma pessoa causada por uma orca livre, no mar. | REAL N2 | Família de orcas livre, vista de cima, plano longo. Dividir em 2 enquadramentos. | ZERO MORTES NO MAR | [ZOOM] lento |
 | 58 | 3:25 a 3:28 | As que a gente conhece aconteceram em cativeiro. | BONECO | Orca sozinha num tanque pequeno, vista de cima. Sem pessoas. | CATIVEIRO | a música fica triste |
 | 59 | 3:28 a 3:35 | Então a isca é a explicação mais assustadora... e a que menos combina com o que elas fizeram. | ANIM | O anzol ciano se desfaz em bolhas. | - | bolhas |
@@ -205,7 +205,7 @@ Tempos estimados: encaixar cada troca na frase depois que a voz estiver pronta. 
 | 69 | 4:14 a 4:16 | O filho tem uns vinte anos. | BONECO | O filho entra: enorme, nadadeira altíssima, bem maior que a mãe. | 20 ANOS | tuba curta |
 | 70 | 4:16 a 4:22 | É um dos maiores machos da região... e ainda almoça na casa da mãe. | BONECO | O filhão come o meio salmão, feliz, ao lado da mãe pequena. | ALMOÇO DA MÃE | nota cômica. Segurar 0,6 s |
 | 71 | 4:22 a 4:24 | Parece mimo, mas é sobrevivência. | REAL N4 | Duas orcas lado a lado, de cima. | - | a trilha fica séria |
-| 72 | 4:24 a 4:30 | Quando a mãe morre, o filho adulto costuma morrer em um ou dois anos. | BONECO | A mãe se apaga devagar; o filho continua sozinho na tela vazia. | 1 OU 2 ANOS | piano, quase silêncio |
+| 72 | 4:24 a 4:30 | Quando a mãe morre, o risco de o filho morrer dispara, principalmente depois dos trinta. | BONECO | A mãe se apaga devagar; o filho continua sozinho na tela vazia. | RISCO DISPARA | piano, quase silêncio |
 | 73 | 4:30 a 4:37 | Ou seja: pra uma orca, dividir comida é cuidar. É o que mantém a família viva, e junta. | REAL N3 | Grupo de orcas emergindo junto. Dividir em 2 enquadramentos. | DIVIDIR É CUIDAR | a trilha abre |
 | 74 | 4:37 a 4:41 | Agora volta pro barco. Por que oferecer isso pra um estranho? | BONECO | Volta ao enquadramento da cena 1: a orca, o barco, a comida no meio. | UM ESTRANHO | [WHOOSH] |
 
@@ -228,7 +228,7 @@ Tempos estimados: encaixar cada troca na frase depois que a voz estiver pronta. 
 
 | Cena | Tempo | Narração | Origem | O que aparece | Texto na tela | Som e efeito |
 |---|---|---|---|---|---|---|
-| 85 | 5:33 a 5:37 | Quase ninguém respondeu. Só em quatro encontros a pessoa aceitou. | ANIM | 34 pontos se apagam; restam 4. | SÓ 4 ACEITARAM | - |
+| 85 | 5:33 a 5:37 | Quase ninguém aceitou. | ANIM | 34 pontos se apagam; restam poucos. | QUASE NINGUÉM | - |
 | 86 | 5:37 a 5:44 | Mas já existiu um lugar onde os humanos responderam. E lá, a conversa era sobre caça. | ANIM | O mapa gira até a Austrália e envelhece, virando papel antigo. | AUSTRÁLIA | [WHOOSH] com a transição do canal |
 | 87 | 5:44 a 5:48 | Sudeste da Austrália. O povo Thaua caçava baleias junto com as orcas, | REAL P | Costa do sudeste da Austrália (busca: Eden NSW coast, Twofold Bay). | POVO THAUA | vento e mar |
 | 88 | 5:48 a 5:50 | e considerava elas seus irmãos. | BONECO | Silhueta de um homem na praia e a nadadeira de uma orca no mar, um de frente pro outro. Sem caricatura, pintura ou traje inventado. | IRMÃOS | - |
