@@ -85,7 +85,7 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - [x] (RETENÇÃO 26/12) golfinhos que pescam junto com pescadores em Laguna (SC). Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [x] (RETENÇÃO 26/12) ratos-gigantes africanos treinados para achar minas. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [x] (RETENÇÃO 26/12) o peixe rêmora usado por pescadores para pegar tartarugas. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
-- [ ] (RETENÇÃO 26/12) abelhas treinadas para farejar explosivos. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
+- [x] (RETENÇÃO 26/12) abelhas treinadas para farejar explosivos. Confirme os fatos em fonte confiável e só faça se houver clipe real, livre e em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) píton com 122 ovos. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) cães farejadores de píton. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o bisão que fere mais gente que o urso. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
@@ -239,6 +239,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - rato-gigante-africano que fareja minas (Cricetomys, APOPO): ~9 meses de treino, sente o explosivo e ignora sucata, leve demais para disparar a mina; Ronin achou 109 minas no Camboja (Guinness 2025, NatGeo, Smithsonian; vídeo Kean et al. 2025 CC BY 4.0, treino com amostras de solo na Tanzânia; ANIMAIS, formato NOVO 20/12, 27,7 s, 2026-12-26)
 - botos de Laguna (SC) que pescam com pescadores: cercam as tainhas e avisam com mergulho ou batida de cabeça/cauda a hora da tarrafa; >100 anos; quase 4x mais peixe em sincronia; sobrevivência ~13% maior (Cantor 2023 PNAS, Max Planck, FAPESP; vídeo de drone Brandl et al. 2025 CC BY 4.0 + closes ilustrativos NOAA; ANIMAIS, formato NOVO 20/12, 28,2 s, 2026-12-27)
 - rêmora usada como anzol vivo para pegar tartaruga (ventosa na cabeça = nadadeira dorsal modificada; corda no rabo; Oceano Índico, relato de Sparrman 1787; quanto mais o hospedeiro avança, mais a ventosa veda; ADW, Dive Magazine, Florida Museum, NOAA; vídeos NOAA Earth Is Blue wk252/269/229/261, pesca não filmada = ilustrativas; ANIMAIS, formato NOVO 20/12, 28,5 s, 2026-12-28)
+- abelhas treinadas para farejar explosivos (Los Alamos, Stealthy Insect Sensor Project): presas em tubinhos, 6 s de cheiro + água com açúcar, 4 rodadas, ~62% treinadas; mostram a língua; teste de campo em 2005 achou C4 num carro; no dia seguinte menos abelhas acertavam (OSTI 964982; vídeo LANL OSTI 1144736, uso livre com aviso; ANIMAIS, formato NOVO 20/12, 27,5 s, 2026-12-30)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
