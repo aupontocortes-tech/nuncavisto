@@ -2,6 +2,7 @@
 
 Todos os vídeos já publicados (atualizado sozinho a cada publicação). PROIBIDO repetir qualquer ASSUNTO desta lista, mesmo com outro título ou ângulo.
 
+- 2027-01-01 | A lampreia, o peixe-vampiro caçado com o próprio cheiro
 - 2026-12-31 | O bisão que fere mais gente que o urso em Yellowstone
 - 2026-12-30 | A abelha que mostra a língua quando fareja bomba
 - 2026-12-29 | Se a orca te der comida, não pegue (vídeo longo https://youtu.be/saSmw-ljagk)
