@@ -89,7 +89,7 @@ A semana só de espaço foi testada e as views caíram (de ~1.000 para 100-350).
 - [ ] (FORMATO NOVO 20/12) píton com 122 ovos. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) cães farejadores de píton. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [x] (FORMATO NOVO 20/12) o bisão que fere mais gente que o urso. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
-- [ ] (FORMATO NOVO 20/12) a lampreia caçada com o próprio cheiro. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
+- [x] (FORMATO NOVO 20/12) a lampreia caçada com o próprio cheiro. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) a tartaruga-jacaré que pesca com a língua. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [x] (FORMATO NOVO 20/12) o peixe-cobra que respira ar. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
 - [ ] (FORMATO NOVO 20/12) o sapo que congela e volta a viver. Confirme os fatos em fonte oficial e só faça se houver clipe real em movimento; senão pule.
@@ -241,6 +241,7 @@ O feed público mostra só os últimos 15 vídeos, então vídeos mais antigos s
 - rêmora usada como anzol vivo para pegar tartaruga (ventosa na cabeça = nadadeira dorsal modificada; corda no rabo; Oceano Índico, relato de Sparrman 1787; quanto mais o hospedeiro avança, mais a ventosa veda; ADW, Dive Magazine, Florida Museum, NOAA; vídeos NOAA Earth Is Blue wk252/269/229/261, pesca não filmada = ilustrativas; ANIMAIS, formato NOVO 20/12, 28,5 s, 2026-12-28)
 - abelhas treinadas para farejar explosivos (Los Alamos, Stealthy Insect Sensor Project): presas em tubinhos, 6 s de cheiro + água com açúcar, 4 rodadas, ~62% treinadas; mostram a língua; teste de campo em 2005 achou C4 num carro; no dia seguinte menos abelhas acertavam (OSTI 964982; vídeo LANL OSTI 1144736, uso livre com aviso; ANIMAIS, formato NOVO 20/12, 27,5 s, 2026-12-30)
 - bisão que fere mais gente que o urso em Yellowstone (até 900 kg, 3x mais rápido que gente; estudo CDC/NPS 2000-2015: 25 feridos, 20 se aproximaram, 12 tirando foto, 10 jogados pro alto; rabo levantado = aviso; vídeos NPS, inclui a perseguição do "Adventure Safely"; formato NOVO 20/12, 27,7 s)
+- lampreia-marinha (Petromyzon marinus), peixe-vampiro dos Grandes Lagos caçado com o próprio cheiro: ~150 dentes; feromônio do macho copiado (3kPZS) em armadilhas pegou até 50% mais fêmeas; cheiro de lampreia morta faz as vivas fugirem (USGS, GLFC; vídeo VOA Connect 2019 PD; ANIMAIS, formato NOVO 20/12, 29,0 s, 2027-01-01)
 
 ## VÍDEOS LONGOS (divulgar nos Shorts do mesmo tema)
 Se o assunto do Short for do mesmo tema de um vídeo longo abaixo, a PRIMEIRA linha da descrição tem que ser:
